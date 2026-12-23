@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malaus! — Kapampangan Learning Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">✦</div>
+        <div>
+          <div class="brand-name">Malaus!</div>
+          <div class="brand-sub">Kapampangan Studio</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">◈</span>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="lessons">
+          <span class="nav-icon">◫</span>
+          <span>Interactive Lessons</span>
+        </button>
+        <button class="nav-item" data-view="quiz">
+          <span class="nav-icon">❖</span>
+          <span>Daily Quiz</span>
+          <span class="nav-pill" id="nav-quiz-pill">Due</span>
+        </button>
+        <button class="nav-item" data-view="pronunciation">
+          <span class="nav-icon">◎</span>
+          <span>Pronunciation Studio</span>
+        </button>
+        <button class="nav-item" data-view="dictionary">
+          <span class="nav-icon">☰</span>
+          <span>Dictionary & Audio</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="streak-card">
+          <div class="streak-label">Daily Streak</div>
+          <div class="streak-value"><span id="sidebar-streak">0</span> days</div>
+          <div class="streak-meta"><span id="sidebar-mastered">0</span> / 1,000 mastered</div>
+        </div>
+        <div class="audio-status-box">
+          <div class="audio-status-title">Voice Engine</div>
+          <div class="audio-status-detail" id="voice-status-text">Checking voices…</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        <div class="topbar-title-group">
+          <h1 class="topbar-title" id="topbar-title">Dashboard</h1>
+          <p class="topbar-subtitle" id="topbar-subtitle">Mayap a abak — welcome back to your Kapampangan practice.</p>
+        </div>
+        <div class="topbar-actions">
+          <label class="speed-control" title="TTS playback speed">
+            <span>Speed</span>
+            <select id="global-speed-select">
+              <option value="0.72">0.7× Slow</option>
+              <option value="0.85" selected>0.85× Learner</option>
+              <option value="1.0">1.0× Natural</option>
+            </select>
+          </label>
+          <button class="btn btn-primary btn-sm" id="topbar-quick-quiz">Daily Quiz</button>
+        </div>
+      </header>
+
+      <main class="content" id="main-content">
+        <div class="loading-state">Loading 1,000 Kapampangan entries & pronunciation notes…</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

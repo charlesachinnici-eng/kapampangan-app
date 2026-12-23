@@ -1,0 +1,283 @@
+{
+  "title": "Kapampangan Phonetic Pronunciation Guide",
+  "intro": "Modern Kapampangan orthography is largely phonetic. Once you master the 5 pure vowels, diphthongs, consonant rules, and stress patterns below, you can accurately pronounce almost any word in the 1,000-word curriculum.",
+  "vowels": [
+    {
+      "letter": "a",
+      "sound": "a in father",
+      "ipa": "/a/",
+      "example": "bale",
+      "meaning": "house",
+      "breakdown": "BAH-leh"
+    },
+    {
+      "letter": "e",
+      "sound": "e in bed",
+      "ipa": "/ɛ/ ~ /e/",
+      "example": "mekeni",
+      "meaning": "come here",
+      "breakdown": "meh-KEH-nee"
+    },
+    {
+      "letter": "i",
+      "sound": "ee in seed",
+      "ipa": "/i/",
+      "example": "ima",
+      "meaning": "mother",
+      "breakdown": "EE-mah"
+    },
+    {
+      "letter": "o",
+      "sound": "o in for (rounded, no 'w' glide)",
+      "ipa": "/o/",
+      "example": "parol",
+      "meaning": "lantern",
+      "breakdown": "pah-ROHL"
+    },
+    {
+      "letter": "u",
+      "sound": "oo in food",
+      "ipa": "/u/",
+      "example": "uran",
+      "meaning": "rain",
+      "breakdown": "oo-RAHN"
+    }
+  ],
+  "vowel_tip": "In many native Kapampangan words, e and i or o and u are closely related (allophones). For example, bale is occasionally heard closer to baley, and parol is sometimes spelled parul.",
+  "diphthongs": [
+    {
+      "diphthong": "ay / ai",
+      "sound": "eye in eye",
+      "example": "babai",
+      "meaning": "woman",
+      "breakdown": "bah-BAH-ee"
+    },
+    {
+      "diphthong": "aw / au",
+      "sound": "ow in cow",
+      "example": "tau",
+      "meaning": "person",
+      "breakdown": "TAH-oo"
+    },
+    {
+      "diphthong": "oy / oi",
+      "sound": "oy in boy",
+      "example": "baboy",
+      "meaning": "pig",
+      "breakdown": "BAH-boy"
+    },
+    {
+      "diphthong": "uy / ui",
+      "sound": "oo-ee blended quickly",
+      "example": "apuy",
+      "meaning": "fire",
+      "breakdown": "ah-POOY"
+    }
+  ],
+  "consonant_rules": [
+    {
+      "id": "unaspirated_stops",
+      "title": "Unaspirated Stops (p, t, k)",
+      "rule": "Say p, t, and k without a heavy puff of air — like the p in 'spin' (not 'pin'), t in 'stop' (not 'top'), and k in 'skin' (not 'kin').",
+      "examples": [
+        {
+          "word": "parol",
+          "breakdown": "pah-ROHL"
+        },
+        {
+          "word": "tau",
+          "breakdown": "TAH-oo"
+        },
+        {
+          "word": "kapilan",
+          "breakdown": "kah-PEE-lahn"
+        }
+      ]
+    },
+    {
+      "id": "initial_ng",
+      "title": "The Velar Nasal (ng)",
+      "rule": "Pronounced like the 'ng' in 'singer' (never like 'finger'). In Kapampangan, 'ng' frequently appears at the beginning of words.",
+      "examples": [
+        {
+          "word": "ngeni",
+          "breakdown": "ngeh-NEE (now)"
+        },
+        {
+          "word": "ngipin",
+          "breakdown": "NGEE-peen (tooth)"
+        }
+      ]
+    },
+    {
+      "id": "tapped_r",
+      "title": "The Trilled or Tapped r",
+      "rule": "A light tap of the tongue against the ridge behind the upper teeth — like the Spanish single r in 'pero', or the fast 'tt' in American English 'butter'.",
+      "examples": [
+        {
+          "word": "uran",
+          "breakdown": "oo-RAHN (rain)"
+        },
+        {
+          "word": "maragul",
+          "breakdown": "mah-rah-GOOL (big)"
+        }
+      ]
+    },
+    {
+      "id": "glottal_stop",
+      "title": "The Glottal Stop (')",
+      "rule": "A brief catch in the throat, like the pause in the middle of 'uh-oh'. Often occurs at the end of vowel-final words or between two vowels.",
+      "examples": [
+        {
+          "word": "wa",
+          "breakdown": "wah' (yes)"
+        },
+        {
+          "word": "ali",
+          "breakdown": "ah-LEE' (no)"
+        },
+        {
+          "word": "bahâ",
+          "breakdown": "bah-HAH' (flood)"
+        }
+      ]
+    },
+    {
+      "id": "loanwords",
+      "title": "Loanword Consonants (c, f, j, q, v, x, z)",
+      "rule": "Used mainly in proper nouns and Spanish/English loanwords. In standard modern Kapampangan spelling, they are usually adapted (c → k/s, f → p, v → b, j → dy).",
+      "examples": [
+        {
+          "word": "dyip",
+          "breakdown": "jeep"
+        },
+        {
+          "word": "opisina",
+          "breakdown": "oh-pee-SEE-nah (office)"
+        }
+      ]
+    }
+  ],
+  "stress_rules": [
+    {
+      "title": "Penultimate Stress (Most Common)",
+      "description": "Stress falls on the second-to-last syllable (louder and slightly longer).",
+      "examples": [
+        {
+          "word": "bale",
+          "meaning": "house",
+          "breakdown": "BAH-leh"
+        },
+        {
+          "word": "manyaman",
+          "meaning": "delicious",
+          "breakdown": "mah-NYA-mahn"
+        }
+      ]
+    },
+    {
+      "title": "Ultimate Stress (Final Syllable)",
+      "description": "Stress falls on the final syllable. Common in two-syllable nouns and verbs.",
+      "examples": [
+        {
+          "word": "uran",
+          "meaning": "rain",
+          "breakdown": "oo-RAHN"
+        },
+        {
+          "word": "abak",
+          "meaning": "morning",
+          "breakdown": "ah-BAHK"
+        },
+        {
+          "word": "maragul",
+          "meaning": "big",
+          "breakdown": "mah-rah-GOOL"
+        }
+      ]
+    },
+    {
+      "title": "Glottal Final Stress",
+      "description": "Words ending with a crisp glottal cut (often written with a circumflex ^ like bahâ) stop abruptly on the final vowel.",
+      "examples": [
+        {
+          "word": "bahâ",
+          "meaning": "flood",
+          "breakdown": "bah-HAH'"
+        },
+        {
+          "word": "bie",
+          "meaning": "life",
+          "breakdown": "bee-EH'"
+        }
+      ]
+    }
+  ],
+  "regional_accents": [
+    {
+      "region": "Wawa (Guagua, Lubao, Sasmuan)",
+      "description": "Softer, sing-song melody with more open vowel transitions."
+    },
+    {
+      "region": "Bacolor (Classical Standard)",
+      "description": "Crisp articulation, traditionally favored in literature and formal speeches."
+    },
+    {
+      "region": "Angeles / San Fernando",
+      "description": "Faster urban cadence with more English and Tagalog code-switching."
+    }
+  ],
+  "starter_breakdowns": [
+    {
+      "kapampangan": "Mekeni",
+      "english": "Come here",
+      "breakdown": "meh-KEH-nee"
+    },
+    {
+      "kapampangan": "Manyaman",
+      "english": "Delicious",
+      "breakdown": "mah-NYA-mahn"
+    },
+    {
+      "kapampangan": "Luid ka!",
+      "english": "Long live! / Cheers!",
+      "breakdown": "loo-EED kah"
+    },
+    {
+      "kapampangan": "Nokarin?",
+      "english": "Where?",
+      "breakdown": "noh-KAH-reen"
+    },
+    {
+      "kapampangan": "Kapilan?",
+      "english": "When?",
+      "breakdown": "kah-PEE-lahn"
+    },
+    {
+      "kapampangan": "Makananu?",
+      "english": "How?",
+      "breakdown": "mah-kah-NAH-noo"
+    },
+    {
+      "kapampangan": "E ku balu",
+      "english": "I don't know",
+      "breakdown": "eh koo BAH-loo"
+    },
+    {
+      "kapampangan": "Dakal a salamat",
+      "english": "Thank you very much",
+      "breakdown": "dah-KAHL ah sah-LAH-maht"
+    },
+    {
+      "kapampangan": "Malaus kayu",
+      "english": "Welcome (plural/polite)",
+      "breakdown": "mah-LAH-oos kah-YOO"
+    },
+    {
+      "kapampangan": "Kabalen",
+      "english": "Townmate / fellow Kapampangan",
+      "breakdown": "kah-BAH-lehn"
+    }
+  ]
+}

@@ -1,0 +1,1001 @@
+Word_ID,Unit,Category,Kapampangan,English,Part_of_Speech,Pronunciation_Guide,Example_or_Root,Audio_File
+w0001,1,Pronouns & Basics,aku,"I, me",pronoun,ah-KOO,Aku i Juan. (I am Juan.),audio/0001_aku.mp3
+w0002,1,Pronouns & Basics,ika,you (singular),pronoun,ee-KAH,Ika ing kaluguran ku. (You are my friend.),audio/0002_ika.mp3
+w0003,1,Pronouns & Basics,iya,"he, she",pronoun,ee-YAH,Iya ing kaklasi ku. (He/She is my classmate.),audio/0003_iya.mp3
+w0004,1,Pronouns & Basics,ikata,we (dual: you and I),pronoun,ee-KAH-tah,Mako na kata. (Let's both leave now.),audio/0004_ikata.mp3
+w0005,1,Pronouns & Basics,itamu,we (inclusive),pronoun,ee-TAH-moo,Mangan tamu. (Let's eat.),audio/0005_itamu.mp3
+w0006,1,Pronouns & Basics,ikami,we (exclusive),pronoun,ee-KAH-mee,Munta kami king balen. (We are going to town.),audio/0006_ikami.mp3
+w0007,1,Pronouns & Basics,ikayu,you (plural / polite),pronoun,ee-KAH-yoo,Masanting kayung abak. (Good morning to you all.),audio/0007_ikayu.mp3
+w0008,1,Pronouns & Basics,ila,they,pronoun,EE-lah,Atilu king bale. (They are at home.),audio/0008_ila.mp3
+w0009,1,Pronouns & Basics,ku,"my, by me",pronoun (enclitic),koo,Bale ku ini. (This is my house.),audio/0009_ku.mp3
+w0010,1,Pronouns & Basics,mu,"your, by you (singular)",pronoun (enclitic),moo,Nanung lagyu mu? (What is your name?),audio/0010_mu.mp3
+w0011,1,Pronouns & Basics,na,"his, her, already",pronoun / adverb,nah,Mangan na ka. (Eat already.),audio/0011_na.mp3
+w0012,1,Pronouns & Basics,mi,our (exclusive),pronoun (enclitic),mee,Iti ing asu mi. (This is our dog.),audio/0012_mi.mp3
+w0013,1,Pronouns & Basics,ta / tamu,our (inclusive),pronoun (enclitic),tah,Iti ing balen tamu. (This is our town.),audio/0013_ta.mp3
+w0014,1,Pronouns & Basics,yu,your (plural),pronoun (enclitic),yoo,Salamat kekayu. (Thank you to you all.),audio/0014_yu.mp3
+w0015,1,Pronouns & Basics,da,"their, by them",pronoun (enclitic),dah,Linawe da ka. (They looked at you.),audio/0015_da.mp3
+w0016,1,Pronouns & Basics,ini,this (near speaker),demonstrative pronoun,EE-nee,Malagu ini. (This is pretty.),audio/0016_ini.mp3
+w0017,1,Pronouns & Basics,iyan,that (near listener),demonstrative pronoun,EE-yahn,Nanu iyan? (What is that?),audio/0017_iyan.mp3
+w0018,1,Pronouns & Basics,ita,that (far from both),demonstrative pronoun,EE-tah,Bale ita. (That over there is a house.),audio/0018_ita.mp3
+w0019,1,Pronouns & Basics,keni,here (near speaker),adverb,KEH-nee,Ume ka keni. (Come here.),audio/0019_keni.mp3
+w0020,1,Pronouns & Basics,ken,there (near listener),adverb,kehn,Atiu ken ing libru. (The book is there.),audio/0020_ken.mp3
+w0021,1,Pronouns & Basics,keta,over there (far),adverb,KEH-tah,Munta tamu keta. (Let's go over there.),audio/0021_keta.mp3
+w0022,1,Pronouns & Basics,wa,yes,particle,wah',"Wa, balu ku. (Yes, I know.)",audio/0022_wa.mp3
+w0023,1,Pronouns & Basics,ali,"no, not",particle,ah-LEE',Ali ku balu. (I don't know.),audio/0023_ali.mp3
+w0024,1,Pronouns & Basics,ala,"none, there is no",existential,AH-lah,Ala kung pera. (I have no money.),audio/0024_ala.mp3
+w0025,1,Pronouns & Basics,ati / atin,"there is, have",existential,AH-tee,Atin kung kutang. (I have a question.),audio/0025_ati.mp3
+w0026,1,Greetings & Courtesy,Mayap a abak,Good morning,phrase,MAH-yahp ah ah-BAHK,"Mayap a abak pu! (Good morning, respectfully!)",audio/0026_mayap_a_abak.mp3
+w0027,1,Greetings & Courtesy,Mayap a ugtu,Good noon,phrase,MAH-yahp ah OOG-too,Mayap a ugtu kekayu. (Good noon to you all.),audio/0027_mayap_a_ugtu.mp3
+w0028,1,Greetings & Courtesy,Mayap a gatpanapun,Good afternoon,phrase,MAH-yahp ah gaht-pah-NAH-poon,Mayap a gatpanapun! (Good afternoon!),audio/0028_mayap_a_gatpanapun.mp3
+w0029,1,Greetings & Courtesy,Mayap a bengi,Good evening / Good night,phrase,MAH-yahp ah BEH-ngee,"Mayap a bengi, matudtud na ka. (Good night, go to sleep.)",audio/0029_mayap_a_bengi.mp3
+w0030,1,Greetings & Courtesy,Komusta ka?,How are you?,phrase,koh-MOOS-tah kah,Komusta na ka? (How are you doing?),audio/0030_komusta_ka.mp3
+w0031,1,Greetings & Courtesy,Masalese ku,I am fine / doing well,phrase,mah-sah-LEH-seh koo,"Masalese ku naman, salamat. (I'm fine too, thanks.)",audio/0031_masalese_ku.mp3
+w0032,1,Greetings & Courtesy,Salamat,Thank you,interjection,sah-LAH-maht,Dakál a salamat! (Thank you very much!),audio/0032_salamat.mp3
+w0033,1,Greetings & Courtesy,Ala ita,You're welcome / It's nothing,phrase,AH-lah EE-tah,"Ala ita, kaluguran. (It's nothing, friend.)",audio/0033_ala_ita.mp3
+w0034,1,Greetings & Courtesy,pu,polite marker (sir/ma'am),particle,poo,"Wa pu. (Yes, sir/ma'am.)",audio/0034_pu.mp3
+w0035,1,Greetings & Courtesy,Pasensya na,Sorry / Excuse me,phrase,pah-SEHN-syah nah,"Pasensya na pu, e ku asadyan. (Sorry, I didn't mean to.)",audio/0035_pasensya_na.mp3
+w0036,1,Greetings & Courtesy,Tabi pu,Excuse me (passing by),phrase,TAH-bee poo,"Tabi pu, malabas ku mu. (Excuse me, just passing through.)",audio/0036_tabi_pu.mp3
+w0037,1,Greetings & Courtesy,Mako na ku,I'm leaving now / Goodbye,phrase,MAH-koh nah koo,"Mako na ku, mag-ingat ka. (I'm going now, take care.)",audio/0037_mako_na_ku.mp3
+w0038,1,Greetings & Courtesy,Mag-ingat ka,Take care,phrase,mahg EE-ngaht kah,Mag-ingat ka king dalan. (Take care on the road.),audio/0038_mag_ingat_ka.mp3
+w0039,1,Greetings & Courtesy,Mikit tamu pasibayu,See you again,phrase,MEE-keet TAH-moo pah-see-BAH-yoo,Mikit tamu pasibayu bukas. (See you again tomorrow.),audio/0039_mikit_tamu_pasibayu.mp3
+w0040,1,Questions,nanu,what,interrogative,NAH-noo,Nanu ing lagyu mu? (What is your name?),audio/0040_nanu.mp3
+w0041,1,Questions,ninu,who,interrogative,NEE-noo,Ninu iya? (Who is he/she?),audio/0041_ninu.mp3
+w0042,1,Questions,nokarin,where,interrogative,noh-KAH-reen,Nokarin ka munta? (Where are you going?),audio/0042_nokarin.mp3
+w0043,1,Questions,kapilan,when,interrogative,kah-PEE-lahn,Kapilan ka muli? (When are you going home?),audio/0043_kapilan.mp3
+w0044,1,Questions,bakit / o ba't,why,interrogative,BAH-keet,Bakit ka makaili? (Why are you laughing?),audio/0044_bakit.mp3
+w0045,1,Questions,makananu,how,interrogative,mah-kah-NAH-noo,Makananu ini? (How is this done?),audio/0045_makananu.mp3
+w0046,1,Questions,pilan,how many,interrogative,PEE-lahn,Pilan la? (How many are they?),audio/0046_pilan.mp3
+w0047,1,Questions,magkanu,how much (price),interrogative,mahg-KAH-noo,Magkanu ini? (How much is this?),audio/0047_magkanu.mp3
+w0048,1,Questions,insanu,which,interrogative,een-SAH-noo,Insanu ing buri mu? (Which one do you want?),audio/0048_insanu.mp3
+w0049,1,Connectors & Particles,at,and,conjunction,aht,Aku at ika. (You and I.),audio/0049_at.mp3
+w0050,1,Connectors & Particles,o,or,conjunction,oh,Danum o kape? (Water or coffee?),audio/0050_o.mp3
+w0051,1,Connectors & Particles,pero / dapot,"but, however",conjunction,PEH-roh,"Buri ku, dapot ala kung oras. (I want to, but I have no time.)",audio/0051_pero.mp3
+w0052,1,Connectors & Particles,uli / pauli,because,conjunction,OO-lee,Mako ku uling bengi na. (I'm leaving because it's night.),audio/0052_uli.mp3
+w0053,1,Connectors & Particles,neng / nung,"if, when",conjunction,nehng,"Nung munta ka, sabian mu. (If you go, tell me.)",audio/0053_neng.mp3
+w0054,1,Connectors & Particles,ing,the (singular subject marker),article,eeng,Ing asu. (The dog.),audio/0054_ing.mp3
+w0055,1,Connectors & Particles,ding / reng,the (plural subject marker),article,deeng,Ding anak. (The children.),audio/0055_ding.mp3
+w0056,1,Connectors & Particles,king,"in, at, to, on",preposition,keeng,King iskwela. (At/to school.),audio/0056_king.mp3
+w0057,1,Connectors & Particles,ning,of (singular marker),article,neeng,Bale ning doktor. (House of the doctor.),audio/0057_ning.mp3
+w0058,1,Connectors & Particles,mu,"only, just",adverb,moo,Dítak mu. (Just a little.),audio/0058_mu.mp3
+w0059,1,Connectors & Particles,namán,"also, too",adverb,nah-MAHN,Aku namán. (Me too.),audio/0059_naman.mp3
+w0060,1,Connectors & Particles,pa,"still, yet, more",adverb,pah,Ati ku pa. (I am still here.),audio/0060_pa.mp3
+w0061,1,Core Verbs,mangan,to eat,verb,MAH-ngahn,Root: pangan. Mangan tamu. (Let's eat.),audio/0061_mangan.mp3
+w0062,1,Core Verbs,minum,to drink,verb,MEE-noom,Root: inum. Minum kang danum. (Drink water.),audio/0062_minum.mp3
+w0063,1,Core Verbs,matudtud,to sleep,verb,mah-TOOD-tood,Root: tudtud. Matudtud na ku. (I'm going to sleep.),audio/0063_matudtud.mp3
+w0064,1,Core Verbs,migising,to wake up,verb,mee-GEE-seeng,Root: gising. Migising ku nang maranun. (I woke up early.),audio/0064_migising.mp3
+w0065,1,Core Verbs,munta,to go,verb,MOON-tah,Root: punta. Munta ku king tindahan. (I'm going to the store.),audio/0065_munta.mp3
+w0066,1,Core Verbs,muli,to go home,verb,MOO-lee,Root: uli. Muli na ku. (I'm going home now.),audio/0066_muli.mp3
+w0067,1,Core Verbs,mako,to leave / depart,verb,MAH-koh,Root: lako. Mako la bukas. (They leave tomorrow.),audio/0067_mako.mp3
+w0068,1,Core Verbs,dátang,to arrive / come,verb,DAH-tahng,Root: datang. Datang ya ngeni. (He/She is coming today.),audio/0068_datang.mp3
+w0069,1,Core Verbs,magsalita,to speak / talk,verb,mahg-sah-LEE-tah,Root: salita. Magsalita kang Kapampangan. (Speak Kapampangan.),audio/0069_magsalita.mp3
+w0070,1,Core Verbs,makiramdam,to listen,verb,mah-kee-RAHM-dahm,Root: damdam. Makiramdam ka kaku. (Listen to me.),audio/0070_makiramdam.mp3
+w0071,1,Core Verbs,manintindi,to understand,verb,mah-neen-TEEN-dee,Root: intindi. Aintindiyan ku. (I understand.),audio/0071_manintindi.mp3
+w0072,1,Core Verbs,mabyasa,to learn,verb,mahb-YAH-sah,Root: byasa. Buri kung mabyasa. (I want to learn.),audio/0072_mabyasa.mp3
+w0073,1,Core Verbs,mamasa,to read,verb,mah-MAH-sah,Root: basa. Mamasa yang libru. (He/She is reading a book.),audio/0073_mamasa.mp3
+w0074,1,Core Verbs,sumulat,to write,verb,soo-MOO-laht,Root: sulat. Sumulat kang lagyu mu. (Write your name.),audio/0074_sumulat.mp3
+w0075,1,Core Verbs,manákit,to see / find,verb,mah-NAH-keet,Root: akit. Akit da ka. (I see you.),audio/0075_manakit.mp3
+w0076,1,Core Verbs,lumawe,to look / watch,verb,loo-MAH-weh,Root: lawe. Lumawe tamu TV. (Let's watch TV.),audio/0076_lumawe.mp3
+w0077,1,Core Verbs,gáwa,to do / make,verb,GAH-wah,Root: gawa. Nanung gagawan mu? (What are you doing?),audio/0077_gawa.mp3
+w0078,1,Core Verbs,bibie / mie,to give,verb,bee-BEE-eh,Root: bie. Bie mu kaku. (Give it to me.),audio/0078_bibie.mp3
+w0079,1,Core Verbs,kuma,to take / get,verb,KOO-mah,Root: kua. Kuma kang danum. (Get some water.),audio/0079_kuma.mp3
+w0080,1,Core Verbs,sali / manali,to buy,verb,SAH-lee,Root: sali. Sali kung tinape. (I will buy bread.),audio/0080_sali.mp3
+w0081,1,Core Verbs,balu,to know (a fact),verb / adj,BAH-loo,Balu ku ing sagot. (I know the answer.),audio/0081_balu.mp3
+w0082,1,Core Verbs,buri,to want / like,verb,BOO-ree,Buri ku ing kape. (I like coffee.),audio/0082_buri.mp3
+w0083,1,Core Verbs,kailangan,to need,verb / noun,kah-ee-LAH-ngahn,Kailangan kung magobra. (I need to work.),audio/0083_kailangan.mp3
+w0084,1,Core Verbs,malyari,can / possible / happen,verb / adj,mahl-YAH-ree,Malyari kung sumaup? (Can I help?),audio/0084_malyari.mp3
+w0085,1,Core Verbs,sumaup,to help,verb,soo-MAH-oop,Root: saup. Saupan mu ku. (Help me.),audio/0085_sumaup.mp3
+w0086,1,Core Verbs,makisabi,to ask a favor / talk politely,verb,mah-kee-SAH-bee,Root: sabi. Makisabi ku pu. (May I ask a favor.),audio/0086_makisabi.mp3
+w0087,1,Core Verbs,magobra,to work,verb,mah-GOHB-rah,Root: obra. Magobra ya king opisina. (He/She works in an office.),audio/0087_magobra.mp3
+w0088,1,Core Verbs,mamyalung,to play,verb,mahm-YAH-loong,Root: pyalung. Mamyalung la reng anak. (The kids are playing.),audio/0088_mamyalung.mp3
+w0089,1,Core Verbs,magpainawa,to rest,verb,mahg-pah-ee-NAH-wah,Root: painawa. Magpainawa ka pa. (Rest a little more.),audio/0089_magpainawa.mp3
+w0090,1,Core Verbs,lumakad,to walk,verb,loo-MAH-kahd,Root: lakad. Lumakad tamu. (Let's walk.),audio/0090_lumakad.mp3
+w0091,1,Core Verbs,mulayi,to run,verb,moo-LAH-yee,Root: pulayi. Mulayi yang mabilis. (He/She runs fast.),audio/0091_mulayi.mp3
+w0092,1,Core Verbs,lukluk,to sit,verb,LOOK-look,Root: lukluk. Lukluk ka pu. (Please sit down.),audio/0092_lukluk.mp3
+w0093,1,Core Verbs,tikdo,to stand up,verb,TEEK-doh,Root: tikdo. Tikdo ka. (Stand up.),audio/0093_tikdo.mp3
+w0094,1,Core Verbs,buklat,to open,verb,BOOK-laht,Root: buklat. Buklat me ing pasbul. (Open the door.),audio/0094_buklat.mp3
+w0095,1,Core Verbs,isara,to close,verb,ee-SAH-rah,Root: sara. Isara me ing awang. (Close the window.),audio/0095_isara.mp3
+w0096,1,Core Verbs,mayli,to laugh,verb,MEYE-lee,Root: ayli. Mayli ya. (He/She is laughing.),audio/0096_mayli.mp3
+w0097,1,Core Verbs,gulisak,to shout,verb,goo-LEE-sahk,Root: gulisak. E ka gugulisak. (Don't shout.),audio/0097_gulisak.mp3
+w0098,1,Core Verbs,manaya,to wait,verb,mah-NAH-yah,Root: panaya. Manaya ka keni. (Wait here.),audio/0098_manaya.mp3
+w0099,1,Core Verbs,lugud,to love,verb / noun,LOO-good,Kaluguran da ka. (I love you.),audio/0099_lugud.mp3
+w0100,1,Core Verbs,tuknang,to stop,verb,TOOK-nahng,Root: tuknang. Tuknang na ka. (Stop already.),audio/0100_tuknang.mp3
+w0101,2,Food & Dining,pamangan,food,noun,pah-MAH-ngahn,Manyaman ing pamangan keni. (The food here is delicious.),audio/0101_pamangan.mp3
+w0102,2,Food & Dining,nasi,cooked rice,noun,NAH-see,Mangan na kang nasi. (Eat some rice already.),audio/0102_nasi.mp3
+w0103,2,Food & Dining,abyas,uncooked rice,noun,AHB-yahs,Sali kang abyas king palengki. (Buy uncooked rice at the market.),audio/0103_abyas.mp3
+w0104,2,Food & Dining,ulam,viand / main dish,noun,OO-lahm,Nanu ing ulam tamu? (What is our main dish?),audio/0104_ulam.mp3
+w0105,2,Food & Dining,tinape,bread,noun,tee-NAH-peh,Buri ku ing mapaling tinape. (I like warm bread.),audio/0105_tinape.mp3
+w0106,2,Food & Dining,karne,meat,noun,KAHR-neh,Atin kaming karne king ref. (We have meat in the fridge.),audio/0106_karne.mp3
+w0107,2,Food & Dining,babi,pork / pig,noun,BAH-bee,Sisig a babi. (Pork sisig.),audio/0107_babi.mp3
+w0108,2,Food & Dining,manuk,chicken,noun,MAH-nook,Lutu kang tinolang manuk. (Cook chicken tinola.),audio/0108_manuk.mp3
+w0109,2,Food & Dining,baka,beef / cow,noun,BAH-kah,Sabaw a baka. (Beef soup.),audio/0109_baka.mp3
+w0110,2,Food & Dining,asan,fish,noun,AH-sahn,Prito kang asan. (Fry some fish.),audio/0110_asan.mp3
+w0111,2,Food & Dining,ebun,egg,noun,EH-boon,Mangan kung ebun neng abak. (I eat eggs in the morning.),audio/0111_ebun.mp3
+w0112,2,Food & Dining,gule,vegetable,noun,GOO-leh,Masustansya ing gule. (Vegetables are nutritious.),audio/0112_gule.mp3
+w0113,2,Food & Dining,prutas,fruit,noun,PROO-tahs,Manyaman ing prutas a ini. (This fruit is delicious.),audio/0113_prutas.mp3
+w0114,2,Food & Dining,sagin,banana,noun,SAH-geen,Kuma kang metung a sagin. (Get one banana.),audio/0114_sagin.mp3
+w0115,2,Food & Dining,mangga,mango,noun,MAHNG-gah,Mayumu ing mangga. (The mango is sweet.),audio/0115_mangga.mp3
+w0116,2,Food & Dining,sabaw,broth / soup,noun,SAH-bow,Mapali ing sabaw. (The soup is hot.),audio/0116_sabaw.mp3
+w0117,2,Food & Dining,pampang,side dish / snack (regional),noun,PAHM-pahng,Kuma kang pampang mu. (Get your snack.),audio/0117_pampang.mp3
+w0118,2,Food & Dining,meryenda,afternoon snack,noun,mehr-YEHN-dah,Mangan tamu meryenda. (Let's eat an afternoon snack.),audio/0118_meryenda.mp3
+w0119,2,Food & Dining,almusal,breakfast,noun,ahl-MOO-sahl,Maglutu na kung almusal. (I'm cooking breakfast now.),audio/0119_almusal.mp3
+w0120,2,Food & Dining,ugtuwan,lunch,noun,oog-TOO-wahn,Nanu ing ugtuwan tamu? (What is our lunch?),audio/0120_ugtuwan.mp3
+w0121,2,Food & Dining,apunan,dinner / supper,noun,ah-POO-nahn,Mangan na tamu apunan. (Let's eat dinner.),audio/0121_apunan.mp3
+w0122,2,Food & Dining,mayumu,sweet / dessert,adjective / noun,mah-YOO-moo,Buri ku ing mayumu. (I like sweets.),audio/0122_mayumu.mp3
+w0123,2,Food & Dining,matas,high / rich (flavor),adjective,MAH-tahs,Matas ing lasa na. (Its flavor is rich.),audio/0123_matas.mp3
+w0124,2,Food & Dining,lasa,taste / flavor,noun,LAH-sah,Masarap ing lasa na. (Its taste is delicious.),audio/0124_lasa.mp3
+w0125,2,Food & Dining,manyaman,delicious / tasty,adjective,mah-NYA-mahn,Manyaman ing lutu mu! (Your cooking is delicious!),audio/0125_manyaman.mp3
+w0126,2,Food & Dining,danum,water,noun,DAH-noom,Minum kang danum. (Drink water.),audio/0126_danum.mp3
+w0127,2,Food & Dining,kape,coffee,noun,KAH-peh,Mapali ing kape. (The coffee is hot.),audio/0127_kape.mp3
+w0128,2,Food & Dining,tsa,tea,noun,tsah,Uminum kung tsa. (I drank tea.),audio/0128_tsa.mp3
+w0129,2,Food & Dining,gatas,milk,noun,GAH-tahs,Lagyan meng gatas. (Put some milk in it.),audio/0129_gatas.mp3
+w0130,2,Food & Dining,dyus,juice,noun,dyoos,Marimla ing dyus. (The juice is cold.),audio/0130_dyus.mp3
+w0131,2,Food & Dining,serbesa,beer,noun,sehr-BEH-sah,Minum yang serbesa. (He/She is drinking beer.),audio/0131_serbesa.mp3
+w0132,2,Food & Dining,yelo,ice,noun,YEH-loh,Ala nang yelo. (There's no more ice.),audio/0132_yelo.mp3
+w0133,2,Food & Dining,sabon,soap (for dishes/washing),noun,SAH-bohn,Gamit kang sabon. (Use soap.),audio/0133_sabon.mp3
+w0134,2,Food & Dining,laro,oil (cooking oil),noun,LAH-roh,Magbuhos kang ditak a laro. (Pour a little oil.),audio/0134_laro.mp3
+w0135,2,Food & Dining,aslam,vinegar,noun,AHS-lahm,Lagyan meng aslam. (Add some vinegar.),audio/0135_aslam.mp3
+w0136,2,Food & Dining,asin,salt,noun,AH-seen,Kulang king asin. (It lacks salt.),audio/0136_asin.mp3
+w0137,2,Food & Dining,paminta,pepper,noun,pah-MEEN-tah,Lagyan meng paminta. (Add pepper.),audio/0137_paminta.mp3
+w0138,2,Food & Dining,asukal / mayumu,sugar,noun,ah-SOO-kahl,Ditak mung asukal. (Just a little sugar.),audio/0138_asukal.mp3
+w0139,2,Food & Dining,toyo,soy sauce,noun,TOH-yoh,Sawsawan a toyo. (Soy sauce dip.),audio/0139_toyo.mp3
+w0140,2,Food & Dining,patis,fish sauce,noun,PAH-tees,Gagamit kung patis. (I use fish sauce.),audio/0140_patis.mp3
+w0141,2,Food & Dining,bawang,garlic,noun,BAH-wahng,Igisa me ing bawang. (Sauté the garlic.),audio/0141_bawang.mp3
+w0142,2,Food & Dining,sibuyas,onion,noun,see-BOO-yahs,Gayat kang sibuyas. (Slice some onion.),audio/0142_sibuyas.mp3
+w0143,2,Food & Dining,kamatis,tomato,noun,kah-MAH-tees,Malutu ing kamatis. (The tomato is ripe/red.),audio/0143_kamatis.mp3
+w0144,2,Food & Dining,laya,ginger,noun,LAH-yah,Lagyan meng laya ing sabaw. (Put ginger in the soup.),audio/0144_laya.mp3
+w0145,2,Food & Dining,sili,chili pepper,noun,SEE-lee,Maparas ing sili. (The chili is spicy.),audio/0145_sili.mp3
+w0146,2,Food & Dining,kalamansi,calamansi (Philippine lime),noun,kah-lah-MAHN-see,Piga kang kalamansi. (Squeeze a calamansi.),audio/0146_kalamansi.mp3
+w0147,2,Food & Dining,mapait,bitter,adjective,mah-PAH-eet,Mapait ing kape. (The coffee is bitter.),audio/0147_mapait.mp3
+w0148,2,Food & Dining,maslam,sour,adjective,MAHS-lahm,Maslam ing mangga. (The mango is sour.),audio/0148_maslam.mp3
+w0149,2,Food & Dining,malat,salty,adjective,MAH-laht,Malat ing ulam. (The dish is salty.),audio/0149_malat.mp3
+w0150,2,Food & Dining,maparas,spicy / hot (chili),adjective,mah-PAH-rahs,Maparas ya ini! (This is spicy!),audio/0150_maparas.mp3
+w0151,2,Food & Dining,matabang,bland / tasteless,adjective,mah-TAH-bahng,Matabang ing sabaw. (The soup is bland.),audio/0151_matabang.mp3
+w0152,2,Food & Dining,mapali,hot (temperature),adjective,mah-PAH-lee,Mapali pa ing nasi. (The rice is still hot.),audio/0152_mapali.mp3
+w0153,2,Food & Dining,marimla,cold,adjective,mah-REEM-lah,Marimla ing danum. (The water is cold.),audio/0153_marimla.mp3
+w0154,2,Food & Dining,lutu,cooked / ripe,adjective / noun,LOO-too,Lutu na ing pamangan. (The food is cooked now.),audio/0154_lutu.mp3
+w0155,2,Food & Dining,sariwa,fresh,adjective,sah-REE-wah,Sariwa ing asan. (The fish is fresh.),audio/0155_sariwa.mp3
+w0156,2,Kitchen & Tableware,kusina,kitchen,noun,koo-SEE-nah,Atiu king kusina i Ima. (Mom is in the kitchen.),audio/0156_kusina.mp3
+w0157,2,Kitchen & Tableware,lamesa,table,noun,lah-MEH-sah,Ilapag mu king lamesa. (Put it on the table.),audio/0157_lamesa.mp3
+w0158,2,Kitchen & Tableware,silya,chair,noun,SEEL-yah,Lukluk ka king silya. (Sit on the chair.),audio/0158_silya.mp3
+w0159,2,Kitchen & Tableware,pinggan,plate,noun,PEENG-gahn,Kuma kang pinggan. (Get a plate.),audio/0159_pinggan.mp3
+w0160,2,Kitchen & Tableware,mangkok,bowl,noun,MAHNG-kohk,Lagyan me king mangkok. (Put it in the bowl.),audio/0160_mangkok.mp3
+w0161,2,Kitchen & Tableware,basu,drinking glass,noun,BAH-soo,Metung a basung danum. (One glass of water.),audio/0161_basu.mp3
+w0162,2,Kitchen & Tableware,tasa,cup / mug,noun,TAH-sah,Tasa ning kape. (Cup of coffee.),audio/0162_tasa.mp3
+w0163,2,Kitchen & Tableware,kutsara,spoon,noun,koot-SAH-rah,Gamit kang kutsara. (Use a spoon.),audio/0163_kutsara.mp3
+w0164,2,Kitchen & Tableware,tinidor,fork,noun,tee-NEE-dohr,Atin bang tinidor? (Is there a fork?),audio/0164_tinidor.mp3
+w0165,2,Kitchen & Tableware,kutsilyo,knife,noun,koot-SEEL-yoh,Mataram ing kutsilyo. (The knife is sharp.),audio/0165_kutsilyo.mp3
+w0166,2,Kitchen & Tableware,kawali,frying pan / wok,noun,kah-WAH-lee,Ipali me ing kawali. (Heat the frying pan.),audio/0166_kawali.mp3
+w0167,2,Kitchen & Tableware,kaserola / kaldero,pot / cooking pot,noun,kah-seh-ROH-lah,Atiu king kaldero ing nasi. (The rice is in the pot.),audio/0167_kaserola.mp3
+w0168,2,Kitchen & Tableware,kalan,stove,noun,KAH-lahn,Patdan me ing kalan. (Turn off the stove.),audio/0168_kalan.mp3
+w0169,2,Kitchen & Tableware,lababo,sink,noun,lah-BAH-boh,Ilage mu king lababo. (Put it in the sink.),audio/0169_lababo.mp3
+w0170,2,Kitchen & Tableware,ref / pridyider,refrigerator,noun,rehf,Ilub mu king ref. (Put it in the fridge.),audio/0170_ref.mp3
+w0171,2,Kitchen & Tableware,sandok,ladle,noun,SAHN-dohk,Kuma kang sandok. (Get a ladle.),audio/0171_sandok.mp3
+w0172,2,Kitchen & Tableware,sangkalan,chopping board,noun,sahng-KAH-lahn,Gayat ka king sangkalan. (Chop on the chopping board.),audio/0172_sangkalan.mp3
+w0173,2,Kitchen & Tableware,garapun,jar,noun,gah-RAH-poon,Atiu king garapun. (It's in the jar.),audio/0173_garapun.mp3
+w0174,2,Kitchen & Tableware,bote,bottle,noun,BOH-teh,Metung a boteng danum. (One bottle of water.),audio/0174_bote.mp3
+w0175,2,Kitchen & Tableware,towel / pamunas,towel / wiping cloth,noun,TOH-wehl,Punasan me ing lamesa. (Wipe the table.),audio/0175_towel.mp3
+w0176,2,Kitchen & Tableware,basurahan,trash can,noun,bah-soo-RAH-hahn,Itapu mu king basurahan. (Throw it in the trash can.),audio/0176_basurahan.mp3
+w0177,2,Kitchen & Tableware,apoy,fire,noun,AH-poy,Maina ing apoy. (The fire is low.),audio/0177_apoy.mp3
+w0178,2,Kitchen & Tableware,kainan,dining area / eatery,noun,kah-EE-nahn,Munta tamu king kainan. (Let's go to the eatery.),audio/0178_kainan.mp3
+w0179,2,Kitchen & Tableware,palengki,wet market,noun,pah-LEHNG-kee,Sali tamu king palengki. (Let's buy at the market.),audio/0179_palengki.mp3
+w0180,2,Kitchen & Tableware,tindahan,store / shop,noun,teen-DAH-hahn,Munta ka king tindahan. (Go to the store.),audio/0180_tindahan.mp3
+w0181,2,Kitchen & Verbs,maglutu,to cook,verb,mahg-LOO-too,Root: lutu. Maglutu ku ngeni. (I'm cooking today.),audio/0181_maglutu.mp3
+w0182,2,Kitchen & Verbs,prito / mamrito,to fry,verb,PREE-toh,Root: prito. Mamrito kung asan. (I'm frying fish.),audio/0182_prito.mp3
+w0183,2,Kitchen & Verbs,igisa,to sauté,verb,ee-GEE-sah,Root: gisa. Igisa me ing bawang. (Sauté the garlic.),audio/0183_igisa.mp3
+w0184,2,Kitchen & Verbs,ilaga / pakuluan,to boil,verb,ee-LAH-gah,Root: laga/kulo. Pakuluan me ing danum. (Boil the water.),audio/0184_ilaga.mp3
+w0185,2,Kitchen & Verbs,ihaw / mangihaw,to grill / roast,verb,EE-how,Root: ihaw. Mangihaw tamung manuk. (Let's grill chicken.),audio/0185_ihaw.mp3
+w0186,2,Kitchen & Verbs,gayat / maggayat,to slice / chop,verb,GAH-yaht,Root: gayat. Gayatan me ing sibuyas. (Slice the onion.),audio/0186_gayat.mp3
+w0187,2,Kitchen & Verbs,manawas / urung,to wash dishes,verb,mah-NAH-wahs,Root: urung. Mag-urung kang pinggan. (Wash the dishes.),audio/0187_manawas.mp3
+w0188,2,Kitchen & Verbs,tikman,to taste,verb,TEEK-mahn,Root: tikim. Tikman me ing ulam. (Taste the dish.),audio/0188_tikman.mp3
+w0189,2,Kitchen & Verbs,idulot / isilbi,to serve,verb,ee-DOO-loht,Root: silbi. Isilbi me ing pamangan. (Serve the food.),audio/0189_idulot.mp3
+w0190,2,Kitchen & Verbs,maghanda,to prepare,verb,mahg-HAHN-dah,Root: handa. Maghanda kang lamesa. (Prepare the table.),audio/0190_maghanda.mp3
+w0191,2,Kitchen & Verbs,buhos,to pour,verb,BOO-hohs,Root: buhos. Ibuhos me ing danum. (Pour the water.),audio/0191_buhos.mp3
+w0192,2,Kitchen & Verbs,halo / igalo,to stir / mix,verb,HAH-loh,Root: halo. Igalo me ing sabaw. (Stir the soup.),audio/0192_halo.mp3
+w0193,2,Kitchen & Verbs,balatan,to peel,verb,bah-LAH-tahn,Root: balat. Balatan me ing sagin. (Peel the banana.),audio/0193_balatan.mp3
+w0194,2,Kitchen & Verbs,danup / maranup,hungry,adjective,DAH-noop,Maranup na ku. (I am hungry already.),audio/0194_danup.mp3
+w0195,2,Kitchen & Verbs,kabsi / mabsi,full (from eating),adjective,KAHB-see,Mabsi na ku. (I am full already.),audio/0195_kabsi.mp3
+w0196,2,Kitchen & Verbs,mau / mamau,thirsty,adjective,MAH-oo,Mamau ku. (I am thirsty.),audio/0196_mau.mp3
+w0197,2,Kitchen & Verbs,ubus / maubus,finished / used up,adjective,OO-boos,Maubus na ing nasi. (The rice is all gone.),audio/0197_ubus.mp3
+w0198,2,Kitchen & Verbs,tira,leftover,noun / verb,TEE-rah,Atin pang tira. (There are still leftovers.),audio/0198_tira.mp3
+w0199,2,Kitchen & Verbs,bayad / mamayad,to pay,verb,BAH-yahd,Root: bayad. Mamayad na ku. (I will pay now.),audio/0199_bayad.mp3
+w0200,2,Kitchen & Verbs,dina / manina,to dine / eat together,verb,DEE-nah,Root: dina. Dina tamu. (Let's eat together.),audio/0200_dina.mp3
+w0201,3,Family & Relatives,pamilya,family,noun,pah-MEEL-yah,Kaluguran ku ing pamilya ku. (I love my family.),audio/0201_pamilya.mp3
+w0202,3,Family & Relatives,ima / inda,mother,noun,EE-mah,Malugud ya i Ima ku. (My mother is loving.),audio/0202_ima.mp3
+w0203,3,Family & Relatives,tatang / ibpa,father,noun,TAH-tahng,Magobra ya i Tatang ku. (My father is working.),audio/0203_tatang.mp3
+w0204,3,Family & Relatives,pengari,parents,noun,peh-NGAH-ree,Igalang mu la reng pengari mu. (Respect your parents.),audio/0204_pengari.mp3
+w0205,3,Family & Relatives,anak,child / son / daughter,noun,AH-nahk,Pilan la reng anak mu? (How many children do you have?),audio/0205_anak.mp3
+w0206,3,Family & Relatives,kapatad,sibling,noun,kah-PAH-tahd,Atlu kami mikakapatad. (We are three siblings.),audio/0206_kapatad.mp3
+w0207,3,Family & Relatives,kuya / kaka,older brother,noun,KOO-yah,Munta ya i Kuya keni. (Older brother is coming here.),audio/0207_kuya.mp3
+w0208,3,Family & Relatives,atsi,older sister,noun,AHT-see,Malagu ya i Atsi ku. (My older sister is pretty.),audio/0208_atsi.mp3
+w0209,3,Family & Relatives,wali,younger sibling,noun,WAH-lee,Magaral ya pa ing wali ku. (My younger sibling is still studying.),audio/0209_wali.mp3
+w0210,3,Family & Relatives,panganay,eldest child,noun,pah-NGAH-neye,Aku ing panganay. (I am the eldest.),audio/0210_panganay.mp3
+w0211,3,Family & Relatives,bunsu,youngest child,noun,BOON-soo,Malambing ing bunsu. (The youngest is affectionate.),audio/0211_bunsu.mp3
+w0212,3,Family & Relatives,apu,grandparent / grandchild,noun,AH-poo,Atiu king bale i Apu. (Grandparent is at home.),audio/0212_apu.mp3
+w0213,3,Family & Relatives,bapa,uncle,noun,BAH-pah,Atin yang saken i Bapa. (Uncle has a car.),audio/0213_bapa.mp3
+w0214,3,Family & Relatives,dara,aunt,noun,DAH-rah,Maglutu ya i Dara. (Aunt is cooking.),audio/0214_dara.mp3
+w0215,3,Family & Relatives,pisan,cousin,noun,PEE-sahn,Pisan ku ya i Marco. (Marco is my cousin.),audio/0215_pisan.mp3
+w0216,3,Family & Relatives,asawa,spouse (husband / wife),noun,ah-SAH-wah,Iya ing asawa ku. (He/She is my spouse.),audio/0216_asawa.mp3
+w0217,3,Family & Relatives,kasal,wedding / marriage,noun,KAH-sahl,Munta kami king kasal. (We are going to the wedding.),audio/0217_kasal.mp3
+w0218,3,Family & Relatives,nobyo / nobya,boyfriend / girlfriend,noun,NOHB-yoh,Ninu ing nobyo mu? (Who is your boyfriend?),audio/0218_nobyo.mp3
+w0219,3,Family & Relatives,kumpare / kumare,godparent / co-parent,noun,koom-PAH-reh,"Komusta ka, Kumpare? (How are you, co-parent/friend?)",audio/0219_kumpare.mp3
+w0220,3,Family & Relatives,inaanak,godchild,noun,ee-nah-AH-nahk,Bie kang regalu king inaanak mu. (Give a gift to your godchild.),audio/0220_inaanak.mp3
+w0221,3,Family & Relatives,kaganak / kamaganak,relative,noun,kah-GAH-nahk,Dakál kaming kamaganak. (We have many relatives.),audio/0221_kaganak.mp3
+w0222,3,Family & Relatives,kawangis,look-alike / resembling,noun / adjective,kah-WAH-ngees,Kawangis me i Tatang mu. (You look like your father.),audio/0222_kawangis.mp3
+w0223,3,Family & Relatives,balayi,child's parent-in-law,noun,bah-LAH-yee,Mikit la reng balayi. (The in-laws met.),audio/0223_balayi.mp3
+w0224,3,Family & Relatives,manugang,son-in-law / daughter-in-law,noun,mah-NOO-gahng,Masipag ya ing manugang ku. (My son/daughter-in-law is hardworking.),audio/0224_manugang.mp3
+w0225,3,Family & Relatives,katugangan,parent-in-law,noun,kah-too-GAH-ngahn,Igalang la reng katugangan. (Respect your in-laws.),audio/0225_katugangan.mp3
+w0226,3,Family & Relatives,bayaw,brother-in-law,noun,BAH-yow,Atiu keni i Bayaw ku. (My brother-in-law is here.),audio/0226_bayaw.mp3
+w0227,3,Family & Relatives,ipag,sister-in-law,noun,EE-pahg,Kaluguran ke ing ipag ku. (I am fond of my sister-in-law.),audio/0227_ipag.mp3
+w0228,3,Family & Relatives,ulila,orphan,noun / adjective,oo-LEE-lah,Saupan mu la reng ulila. (Help the orphans.),audio/0228_ulila.mp3
+w0229,3,Family & Relatives,kabalen,townmate / fellow Kapampangan,noun,kah-BAH-lehn,Kabalen da ka! (You are my fellow townmate!),audio/0229_kabalen.mp3
+w0230,3,Family & Relatives,siping-bale,neighbor,noun,SEE-peeng BAH-leh,Mabait la reng siping-bale mi. (Our neighbors are kind.),audio/0230_siping_bale.mp3
+w0231,3,People & Roles,tau,person / human,noun,TAH-oo,Mabait yang tau. (He/She is a kind person.),audio/0231_tau.mp3
+w0232,3,People & Roles,lalaki,man / male,noun / adjective,lah-LAH-kee,Anak a lalaki. (Boy.),audio/0232_lalaki.mp3
+w0233,3,People & Roles,babai,woman / female,noun / adjective,bah-BAH-ee,Anak a babai. (Girl.),audio/0233_babai.mp3
+w0234,3,People & Roles,baintau,young man / bachelor,noun,bah-een-TAH-oo,Masanting ya ing baintau. (The young man is handsome.),audio/0234_baintau.mp3
+w0235,3,People & Roles,dalaga,young woman / maiden,noun,dah-LAH-gah,Malagu ya ing dalaga. (The young woman is pretty.),audio/0235_dalaga.mp3
+w0236,3,People & Roles,matua,old / elder,adjective / noun,mah-TOO-ah,Matua na ya i Apu. (Grandparent is already old.),audio/0236_matua.mp3
+w0237,3,People & Roles,kayanakan,youth / young people,noun,kah-yah-NAH-kahn,Masigla la reng kayanakan. (The youth are energetic.),audio/0237_kayanakan.mp3
+w0238,3,People & Roles,kaluguran,friend / beloved,noun,kah-loo-GOO-rahn,Matalik kung kaluguran. (My close friend.),audio/0238_kaluguran.mp3
+w0239,3,People & Roles,kalaban,enemy / opponent,noun,kah-LAH-bahn,Ala kung kalaban. (I have no enemies.),audio/0239_kalaban.mp3
+w0240,3,People & Roles,bisita,visitor / guest,noun,bee-SEE-tah,Atin tamung bisita. (We have visitors.),audio/0240_bisita.mp3
+w0241,3,People & Roles,talapagobra,worker / employee,noun,tah-lah-pah-GOHB-rah,Masipag ya ing talapagobra. (The worker is diligent.),audio/0241_talapagobra.mp3
+w0242,3,People & Roles,guro / mestru,teacher,noun,GOO-roh,Magaling ya ing mestru mi. (Our teacher is good.),audio/0242_guro.mp3
+w0243,3,People & Roles,estudyante,student,noun,ehs-tood-YAHN-teh,Dakal lang estudyante. (There are many students.),audio/0243_estudyante.mp3
+w0244,3,People & Roles,kaklasi,classmate,noun,kahk-LAH-see,Kaklasi ke i Ana. (Ana is my classmate.),audio/0244_kaklasi.mp3
+w0245,3,People & Roles,doktor,doctor,noun,DOHK-tohr,Munta ka king doktor. (Go to the doctor.),audio/0245_doktor.mp3
+w0246,3,People & Roles,nars,nurse,noun,nahrs,Maingat ya ing nars. (The nurse is careful.),audio/0246_nars.mp3
+w0247,3,People & Roles,pulis,police officer,noun,POO-lees,Inyaus da ing pulis. (They called the police.),audio/0247_pulis.mp3
+w0248,3,People & Roles,pari,priest,noun,PAH-ree,Magsalita ya ing pari. (The priest is speaking.),audio/0248_pari.mp3
+w0249,3,People & Roles,punong-balen,mayor / town leader,noun,POO-nohng BAH-lehn,Sinabi ning punong-balen. (The town leader said so.),audio/0249_punong_balen.mp3
+w0250,3,People & Roles,katiwala,caretaker / trusted helper,noun,kah-tee-WAH-lah,Iya ing katiwala mi. (He/She is our caretaker.),audio/0250_katiwala.mp3
+w0251,3,Home & Living,bale,house / home,noun,BAH-leh,Maragul ing bale da. (Their house is big.),audio/0251_bale.mp3
+w0252,3,Home & Living,kwarto / silid,bedroom / room,noun,KWAHR-toh,Matudtud ku king kwarto. (I sleep in the bedroom.),audio/0252_kwarto.mp3
+w0253,3,Home & Living,sala,living room,noun,SAH-lah,Atilu king sala. (They are in the living room.),audio/0253_sala.mp3
+w0254,3,Home & Living,banyo / kasilyas,bathroom / restroom,noun,BAHN-yoh,Nokarin ya ing banyo? (Where is the bathroom?),audio/0254_banyo.mp3
+w0255,3,Home & Living,bubungan,roof,noun,boo-BOO-ngahn,Matas ing bubungan. (The roof is high.),audio/0255_bubungan.mp3
+w0256,3,Home & Living,dingding,wall,noun,DEENG-deeng,Maputi ing dingding. (The wall is white.),audio/0256_dingding.mp3
+w0257,3,Home & Living,salug,floor,noun,SAH-loog,Malinis ing salug. (The floor is clean.),audio/0257_salug.mp3
+w0258,3,Home & Living,pasbul,door,noun,PAHS-bool,Isara me ing pasbul. (Close the door.),audio/0258_pasbul.mp3
+w0259,3,Home & Living,awang,window,noun,AH-wahng,Buklat me ing awang. (Open the window.),audio/0259_awang.mp3
+w0260,3,Home & Living,eran,stairs / ladder,noun,EH-rahn,Umakyat ka king eran. (Go up the stairs.),audio/0260_eran.mp3
+w0261,3,Home & Living,balkonahe,balcony / porch,noun,bahl-koh-NAH-heh,Magpainawa tamu king balkonahe. (Let's rest on the porch.),audio/0261_balkonahe.mp3
+w0262,3,Home & Living,bakuran,yard / compound,noun,bah-KOO-rahn,Mamyalung la king bakuran. (They're playing in the yard.),audio/0262_bakuran.mp3
+w0263,3,Home & Living,hardin,garden,noun,HAHR-deen,Dakal a sampaga king hardin. (There are many flowers in the garden.),audio/0263_hardin.mp3
+w0264,3,Home & Living,tarangkahan,gate,noun,tah-rahng-KAH-hahn,Ikandado me ing tarangkahan. (Lock the gate.),audio/0264_tarangkahan.mp3
+w0265,3,Home & Living,bako / bakod,fence,noun,BAH-koh,Matibe ing bakod. (The fence is sturdy.),audio/0265_bako.mp3
+w0266,3,Home & Living,garahe,garage,noun,gah-RAH-heh,Atiu king garahe ing saken. (The car is in the garage.),audio/0266_garahe.mp3
+w0267,3,Home & Living,bodega,storage room,noun,boh-DEH-gah,Itabi mu king bodega. (Store it in the storage room.),audio/0267_bodega.mp3
+w0268,3,Home & Living,bantayan,guardhouse / lookout,noun,bahn-TAH-yahn,Atiu king bantayan. (It's at the guardhouse.),audio/0268_bantayan.mp3
+w0269,3,Home & Living,tulay,bridge / small walkway,noun,TOO-leye,Dalan ka king tulay. (Pass over the bridge.),audio/0269_tulay.mp3
+w0270,3,Home & Living,dalan,road / street,noun,DAH-lahn,Malapad ing dalan. (The road is wide.),audio/0270_dalan.mp3
+w0271,3,Home & Living,baryo / barangay,village / neighborhood,noun,BAHR-yoh,Tahimik king barangay mi. (It's quiet in our neighborhood.),audio/0271_baryo.mp3
+w0272,3,Home & Living,kanto,corner (street),noun,KAHN-toh,Atiu king kanto ing tindahan. (The store is on the corner.),audio/0272_kanto.mp3
+w0273,3,Home & Living,ilug,river,noun,EE-loog,Malapit kami king ilug. (We live near the river.),audio/0273_ilug.mp3
+w0274,3,Home & Living,balen,town,noun,BAH-lehn,Munta ku king balen. (I'm going to town.),audio/0274_balen.mp3
+w0275,3,Home & Living,syudad,city,noun,SYOO-dahd,Maragul ing syudad. (The city is big.),audio/0275_syudad.mp3
+w0276,3,Household Items,kama / pagkeran,bed,noun,KAH-mah,Malambot ing kama. (The bed is soft.),audio/0276_kama.mp3
+w0277,3,Household Items,unan,pillow,noun,OO-nahn,Kuma kang unan. (Get a pillow.),audio/0277_unan.mp3
+w0278,3,Household Items,ulunan,blanket / quilt,noun,oo-LOO-nahn,"Marimla, gamit kang ulunan. (It's cold, use a blanket.)",audio/0278_ulunan.mp3
+w0279,3,Household Items,kulambu,mosquito net,noun,koo-LAHM-boo,Ikabit me ing kulambu. (Put up the mosquito net.),audio/0279_kulambu.mp3
+w0280,3,Household Items,aparador,cabinet / wardrobe,noun,ah-pah-RAH-dohr,Itabi mu king aparador. (Keep it in the cabinet.),audio/0280_aparador.mp3
+w0281,3,Household Items,salamin,mirror / eyeglasses,noun,sah-LAH-meen,Linawe ku king salamin. (I looked in the mirror.),audio/0281_salamin.mp3
+w0282,3,Household Items,sulu / ilaw,light / lamp,noun,SOO-loo,Sindi me ing sulu. (Turn on the light.),audio/0282_sulu.mp3
+w0283,3,Household Items,bentilador,electric fan,noun,behn-tee-LAH-dohr,"Mapali, patukli me ing bentilador. (It's hot, turn on the fan.)",audio/0283_bentilador.mp3
+w0284,3,Household Items,susian / susi,key,noun,soo-SEE-ahn,Nokarin ya ing susi? (Where is the key?),audio/0284_susian.mp3
+w0285,3,Household Items,kandado,padlock / lock,noun,kahn-DAH-doh,Ikabit me ing kandado. (Put on the padlock.),audio/0285_kandado.mp3
+w0286,3,Household Items,orasan,clock / watch,noun,oh-RAH-sahn,Ala nang baterya ing orasan. (The clock has no battery.),audio/0286_orasan.mp3
+w0287,3,Household Items,palis,broom,noun,PAH-lees,Kuma kang palis. (Get a broom.),audio/0287_palis.mp3
+w0288,3,Household Items,mamilis,to sweep,verb,mah-MEE-lees,Root: palis. Mamilis kang salug. (Sweep the floor.),audio/0288_mamilis.mp3
+w0289,3,Household Items,maglinis,to clean,verb,mahg-LEE-nees,Root: linis. Maglinis tamung bale. (Let's clean the house.),audio/0289_maglinis.mp3
+w0290,3,Household Items,maglaba,to wash clothes,verb,mahg-LAH-bah,Root: laba. Maglaba ku bukas. (I'll wash clothes tomorrow.),audio/0290_maglaba.mp3
+w0291,3,Household Items,malan,clothes / clothing,noun,MAH-lahn,Malinis la reng malan ku. (My clothes are clean.),audio/0291_malan.mp3
+w0292,3,Household Items,sapatu,shoes,noun,sah-PAH-too,Bayu la reng sapatu mu. (Your shoes are new.),audio/0292_sapatu.mp3
+w0293,3,Household Items,tsinelas,slippers / flip-flops,noun,tsee-NEH-lahs,Isulud mu la reng tsinelas. (Put on the slippers.),audio/0293_tsinelas.mp3
+w0294,3,Household Items,tabo,water dipper,noun,TAH-boh,Kuma kang tabo king banyo. (Get a dipper in the bathroom.),audio/0294_tabo.mp3
+w0295,3,Household Items,timba,bucket / pail,noun,TEEM-bah,Katmu ya ing timba. (The bucket is full.),audio/0295_timba.mp3
+w0296,3,Household Items,tuwalya,towel,noun,too-WAHL-yah,Kuma kang tuwalya. (Get a towel.),audio/0296_tuwalya.mp3
+w0297,3,Household Items,manigu,to bathe / take a shower,verb,mah-NEE-goo,Root: sigu/digu. Manigu na ku. (I'm taking a shower now.),audio/0297_manigu.mp3
+w0298,3,Household Items,suklay,comb,noun,SOOK-leye,Gamit kang suklay. (Use a comb.),audio/0298_suklay.mp3
+w0299,3,Household Items,telepono,telephone / phone,noun,teh-leh-POH-noh,Tumuing ing telepono. (The phone is ringing.),audio/0299_telepono.mp3
+w0300,3,Household Items,tali,rope / string,noun,TAH-lee,Itali mu iti. (Tie this up.),audio/0300_tali.mp3
+w0301,4,Numbers,wala / ala,zero,number,WAH-lah,Ala yang laman. (It has zero/no contents.),audio/0301_wala.mp3
+w0302,4,Numbers,metung,one,number,MEH-toong,Metung a basung danum. (One glass of water.),audio/0302_metung.mp3
+w0303,4,Numbers,adwa,two,number,AHD-wah,Adwang anak. (Two children.),audio/0303_adwa.mp3
+w0304,4,Numbers,atlu,three,number,AHT-loo,Atlung aldo. (Three days.),audio/0304_atlu.mp3
+w0305,4,Numbers,apat,four,number,AH-paht,Apat a libru. (Four books.),audio/0305_apat.mp3
+w0306,4,Numbers,lima,five,number,LEE-mah,Limang pisu. (Five pesos.),audio/0306_lima.mp3
+w0307,4,Numbers,anam,six,number,AH-nahm,Anam a bulan. (Six months.),audio/0307_anam.mp3
+w0308,4,Numbers,pitu,seven,number,PEE-too,Pitung aldo king paruminggu. (Seven days in a week.),audio/0308_pitu.mp3
+w0309,4,Numbers,walu,eight,number,WAH-loo,Walung oras. (Eight hours.),audio/0309_walu.mp3
+w0310,4,Numbers,siyam,nine,number,SEE-yahm,Siyam a tau. (Nine people.),audio/0310_siyam.mp3
+w0311,4,Numbers,apulu,ten,number,ah-POO-loo,Apulung banua. (Ten years.),audio/0311_apulu.mp3
+w0312,4,Numbers,labing metung,eleven,number,LAH-beeng MEH-toong,Labing metung a bulan. (Eleven months.),audio/0312_labing_metung.mp3
+w0313,4,Numbers,labing adwa,twelve,number,LAH-beeng AHD-wah,Labing adwang bulan. (Twelve months.),audio/0313_labing_adwa.mp3
+w0314,4,Numbers,adwang pulu,twenty,number,AHD-wahng POO-loo,Adwang pulung pisu. (Twenty pesos.),audio/0314_adwang_pulu.mp3
+w0315,4,Numbers,atlung pulu,thirty,number,AHT-loong POO-loo,Atlung pulung aldo. (Thirty days.),audio/0315_atlung_pulu.mp3
+w0316,4,Numbers,apat a pulu,forty,number,AH-paht ah POO-loo,Apat a pulung banua. (Forty years.),audio/0316_apat_a_pulu.mp3
+w0317,4,Numbers,limang pulu,fifty,number,LEE-mahng POO-loo,Limang pulung pisu. (Fifty pesos.),audio/0317_limang_pulu.mp3
+w0318,4,Numbers,dinalan,one hundred,number,dee-NAH-lahn,Dinalan a pisu. (One hundred pesos.),audio/0318_dinalan.mp3
+w0319,4,Numbers,libu,one thousand,number,LEE-boo,Metung a libu. (One thousand.),audio/0319_libu.mp3
+w0320,4,Numbers,milyun,one million,number,MEEL-yoon,Metung a milyun. (One million.),audio/0320_milyun.mp3
+w0321,4,Numbers,mumuna,first,ordinal / adjective,moo-MOO-nah,Ing mumunang aldo. (The first day.),audio/0321_mumuna.mp3
+w0322,4,Numbers,kadwa,second,ordinal / adjective,KAHD-wah,Ing kadwang anak. (The second child.),audio/0322_kadwa.mp3
+w0323,4,Numbers,katlu,third,ordinal / adjective,KAHT-loo,Ing katlung banua. (The third year.),audio/0323_katlu.mp3
+w0324,4,Numbers,kapitna / kapitnang,half,noun / quantifier,kah-PEET-nah,Kapitnang oras. (Half an hour.),audio/0324_kapitna.mp3
+w0325,4,Numbers,kabuuan,total / whole,noun,kah-boo-OO-ahn,Ing kabuuan ning bayad. (The total of the payment.),audio/0325_kabuuan.mp3
+w0326,4,Time & Frequency,oras,hour / time,noun,OH-rahs,Nanung oras na? (What time is it now?),audio/0326_oras.mp3
+w0327,4,Time & Frequency,minutu,minute,noun,mee-NOO-too,Limang minutu mu. (Just five minutes.),audio/0327_minutu.mp3
+w0328,4,Time & Frequency,segundu,second (time),noun,seh-GOON-doo,Manaya kang ditak a segundu. (Wait a few seconds.),audio/0328_segundu.mp3
+w0329,4,Time & Frequency,abak,morning,noun,ah-BAHK,Maranun a abak. (Early morning.),audio/0329_abak.mp3
+w0330,4,Time & Frequency,ugtu,noon / midday,noun,OOG-too,Mangan tamu neng ugtu. (Let's eat at noon.),audio/0330_ugtu.mp3
+w0331,4,Time & Frequency,gatpanapun,afternoon,noun,gaht-pah-NAH-poon,Munta ku neng gatpanapun. (I'll go in the afternoon.),audio/0331_gatpanapun.mp3
+w0332,4,Time & Frequency,bengi,night / evening,noun,BEH-ngee,Tahimik neng bengi. (It's quiet at night.),audio/0332_bengi.mp3
+w0333,4,Time & Frequency,kapitangan bengi,midnight,noun,kah-pee-TAH-ngahn BEH-ngee,Uli na ning kapitangan bengi. (Because it's midnight.),audio/0333_kapitangan_bengi.mp3
+w0334,4,Time & Frequency,ngeni,now / today,adverb,ngeh-NEE,Mako na ku ngeni. (I'm leaving now.),audio/0334_ngeni.mp3
+w0335,4,Time & Frequency,napun,yesterday,adverb,NAH-poon,Dinatang ya napun. (He/She arrived yesterday.),audio/0335_napun.mp3
+w0336,4,Time & Frequency,bukas,tomorrow,adverb,BOO-kahs,Mikit tamu bukas. (See you tomorrow.),audio/0336_bukas.mp3
+w0337,4,Time & Frequency,aldo-aldo,every day / daily,adverb,AHL-doh AHL-doh,Mag-ensayo ku aldo-aldo. (I practice every day.),audio/0337_aldo_aldo.mp3
+w0338,4,Time & Frequency,parati / madalas,always / often,adverb,pah-RAH-tee,Parati yang masaya. (He/She is always happy.),audio/0338_parati.mp3
+w0339,4,Time & Frequency,misan-misan,sometimes / occasionally,adverb,MEE-sahn MEE-sahn,Misan-misan mu. (Only sometimes.),audio/0339_misan_misan.mp3
+w0340,4,Time & Frequency,maralas,frequently / often,adverb,mah-RAH-lahs,Maralas kaming munta karin. (We go there frequently.),audio/0340_maralas.mp3
+w0341,4,Time & Frequency,bibihira,rarely / seldom,adverb,bee-bee-HEE-rah,Bibihira yang datang. (He/She rarely comes.),audio/0341_bibihira.mp3
+w0342,4,Time & Frequency,maranun,early,adverb / adjective,mah-RAH-noon,Migising ku nang maranun. (I woke up early.),audio/0342_maranun.mp3
+w0343,4,Time & Frequency,tauli,late / last,adverb / adjective,tah-OO-lee,Tauli na ku. (I am late already.),audio/0343_tauli.mp3
+w0344,4,Time & Frequency,saguli,in a moment / brief,adverb / adjective,sah-GOO-lee,Manaya kang saguli. (Wait a moment.),audio/0344_saguli.mp3
+w0345,4,Time & Frequency,maluat,long time / slow,adverb / adjective,mah-LOO-aht,Maluat na ku keni. (I've been here a long time.),audio/0345_maluat.mp3
+w0346,4,Time & Frequency,dati,formerly / before,adverb,DAH-tee,Dati kaming makatuknang karin. (We used to live there.),audio/0346_dati.mp3
+w0347,4,Time & Frequency,bayu,before / new,preposition / adjective,BAH-yoo,Bayu ku mako. (Before I leave.),audio/0347_bayu.mp3
+w0348,4,Time & Frequency,kayari,after / afterwards,preposition / adverb,kah-YAH-ree,Kayari ning klase. (After class.),audio/0348_kayari.mp3
+w0349,4,Time & Frequency,kabang,while,conjunction,KAH-bahng,Kabang maglutu ku. (While I am cooking.),audio/0349_kabang.mp3
+w0350,4,Time & Frequency,angga,until / up to,preposition,AHNG-gah,Angga bukas! (Until tomorrow!),audio/0350_angga.mp3
+w0351,4,Calendar,aldo,day / sun,noun,AHL-doh,Masanting ing aldo ngeni. (The day/sun is nice today.),audio/0351_aldo.mp3
+w0352,4,Calendar,paruminggu,week,noun,pah-roo-MEENG-goo,Munta ku king tutuki a paruminggu. (I'm going next week.),audio/0352_paruminggu.mp3
+w0353,4,Calendar,bulan,month / moon,noun,BOO-lahn,Sali ku king tutuki a bulan. (I'll buy next month.),audio/0353_bulan.mp3
+w0354,4,Calendar,banua,year / sky,noun,bah-NOO-ah,Bayung banua. (New Year.),audio/0354_banua.mp3
+w0355,4,Calendar,Lunes,Monday,noun,LOO-nehs,Lunes ing umpisa ning obra. (Monday is the start of work.),audio/0355_lunes.mp3
+w0356,4,Calendar,Martes,Tuesday,noun,MAHR-tehs,Mikit tamu king Martes. (See you on Tuesday.),audio/0356_martes.mp3
+w0357,4,Calendar,Miyerkules,Wednesday,noun,mee-yehr-KOO-lehs,Atin kaming pulung king Miyerkules. (We have a meeting on Wednesday.),audio/0357_miyerkules.mp3
+w0358,4,Calendar,Huwebes,Thursday,noun,hoo-WEH-behs,Mamyalung kung chess neng Huwebes. (I play chess on Thursdays.),audio/0358_huwebes.mp3
+w0359,4,Calendar,Biyernes,Friday,noun,bee-YEHR-nehs,Malapit na ing Biyernes. (Friday is near.),audio/0359_biyernes.mp3
+w0360,4,Calendar,Sabado,Saturday,noun,sah-BAH-doh,Ala kung obra neng Sabado. (I have no work on Saturday.),audio/0360_sabado.mp3
+w0361,4,Calendar,Domingo,Sunday,noun,doh-MEE-ngoh,Magsimba kami neng Domingo. (We go to church on Sunday.),audio/0361_domingo.mp3
+w0362,4,Calendar,Enero,January,noun,eh-NEH-roh,Marimla neng Enero. (It's cold in January.),audio/0362_enero.mp3
+w0363,4,Calendar,Pebrero,February,noun,pehb-REH-roh,Bulan ning lugud ing Pebrero. (February is the month of love.),audio/0363_pebrero.mp3
+w0364,4,Calendar,Marso,March,noun,MAHR-soh,Umpisa ning pali king Marso. (Heat starts in March.),audio/0364_marso.mp3
+w0365,4,Calendar,Abril,April,noun,AHB-reel,Mapali neng Abril. (It's hot in April.),audio/0365_abril.mp3
+w0366,4,Calendar,Mayo,May,noun,MAH-yoh,Dakal a fiesta neng Mayo. (There are many fiestas in May.),audio/0366_mayo.mp3
+w0367,4,Calendar,Hunyo,June,noun,HOON-yoh,Umpisa ning uran ing Hunyo. (Rain starts in June.),audio/0367_hunyo.mp3
+w0368,4,Calendar,Hulyo,July,noun,HOOL-yoh,Maralas ing uran neng Hulyo. (It rains often in July.),audio/0368_hulyo.mp3
+w0369,4,Calendar,Agosto,August,noun,ah-GOHS-toh,Umpisa ning klase king Agosto. (Classes start in August.),audio/0369_agosto.mp3
+w0370,4,Calendar,Setyembre,September,noun,seht-YEHM-breh,Setyembre na naman. (It's September again.),audio/0370_setyembre.mp3
+w0371,4,Calendar,Oktubre,October,noun,ohk-TOOB-reh,Oktubre ing kaaldawan ku. (My birthday is in October.),audio/0371_oktubre.mp3
+w0372,4,Calendar,Nobyembre,November,noun,nohb-YEHM-breh,Undas neng Nobyembre. (All Saints' Day is in November.),audio/0372_nobyembre.mp3
+w0373,4,Calendar,Disyembre,December,noun,dees-YEHM-breh,Pasku na neng Disyembre. (It's Christmas in December.),audio/0373_disyembre.mp3
+w0374,4,Calendar,kaaldawan,birthday / feast day,noun,kah-ahl-DAH-wahn,Masayang kaaldawan! (Happy birthday!),audio/0374_kaaldawan.mp3
+w0375,4,Calendar,kapanahunan,season / era,noun,kah-pah-nah-HOO-nahn,Kapanahunan ning pali. (Hot/summer season.),audio/0375_kapanahunan.mp3
+w0376,4,Weather & Nature,panaun,weather / time / season,noun,pah-NAH-oon,Masanting ing panaun. (The weather is nice.),audio/0376_panaun.mp3
+w0377,4,Weather & Nature,uran,rain,noun / verb,oo-RAHN,Muran na. (It's raining now.),audio/0377_uran.mp3
+w0378,4,Weather & Nature,muran,to rain,verb,MOO-rahn,Root: uran. Muran ya kanu bukas. (They say it will rain tomorrow.),audio/0378_muran.mp3
+w0379,4,Weather & Nature,angin,wind / air,noun,AH-ngeen,Masikan ing angin. (The wind is strong.),audio/0379_angin.mp3
+w0380,4,Weather & Nature,bigâ,cloud,noun,bee-GAH',Matuling la reng biga. (The clouds are dark.),audio/0380_biga.mp3
+w0381,4,Weather & Nature,bagyu,typhoon / storm,noun,BAHG-yoo,Atin bagyu keni. (There is a typhoon here.),audio/0381_bagyu.mp3
+w0382,4,Weather & Nature,kidlat,lightning,noun,KEED-laht,Masikan ing kidlat. (The lightning is strong.),audio/0382_kidlat.mp3
+w0383,4,Weather & Nature,duldul,thunder,noun,DOOL-dool,Maramdam ing duldul. (The thunder can be heard.),audio/0383_duldul.mp3
+w0384,4,Weather & Nature,bahâ,flood,noun,bah-HAH',Matas ing baha king dalan. (The flood is high on the road.),audio/0384_baha.mp3
+w0385,4,Weather & Nature,pali / kapali,heat / warm weather,noun / adjective,PAH-lee,Mapali ing panaun ngeni. (The weather is hot today.),audio/0385_pali.mp3
+w0386,4,Weather & Nature,dimla / karimla,coldness / cool weather,noun / adjective,DEEM-lah,Marimla king luwal. (It's cold outside.),audio/0386_dimla.mp3
+w0387,4,Weather & Nature,ambun,drizzle / morning mist,noun,AHM-boon,Manganambun pa mu. (It's just drizzling.),audio/0387_ambun.mp3
+w0388,4,Weather & Nature,buhawi,tornado / whirlwind,noun,boo-HAH-wee,Katakut ing buhawi. (A tornado is scary.),audio/0388_buhawi.mp3
+w0389,4,Weather & Nature,balaghari / bahaghari,rainbow,noun,bah-lahg-HAH-ree,Malagu ing bahaghari. (The rainbow is pretty.),audio/0389_balaghari.mp3
+w0390,4,Weather & Nature,batuin,star,noun,bah-TOO-een,Dakal a batuin king banua. (There are many stars in the sky.),audio/0390_batuin.mp3
+w0391,4,Weather & Nature,silo / sala,sunlight / brightness,noun,SEE-loh,Maslag ing aldo. (The sun is bright.),audio/0391_silo.mp3
+w0392,4,Weather & Nature,salu / lilung,shade / shadow,noun,SAH-loo,Atiu king lilung. (It's in the shade.),audio/0392_salu.mp3
+w0393,4,Weather & Nature,basâ,wet,adjective,bah-SAH',Basa ing dalan. (The road is wet.),audio/0393_basa.mp3
+w0394,4,Weather & Nature,langi / malangi,dry,adjective,LAH-ngee,Malangi na ing malan. (The clothes are dry now.),audio/0394_langi.mp3
+w0395,4,Weather & Nature,lindu,earthquake,noun,LEEN-doo,Atin lindu napun. (There was an earthquake yesterday.),audio/0395_lindu.mp3
+w0396,4,Weather & Nature,gabun,soil / earth / ground,noun,GAH-boon,Basa ing gabun. (The ground is wet.),audio/0396_gabun.mp3
+w0397,4,Weather & Nature,bunduk,mountain,noun,BOON-dook,Matas ing Bunduk Arayat. (Mount Arayat is high.),audio/0397_bunduk.mp3
+w0398,4,Weather & Nature,dagat,sea / ocean,noun,DAH-gaht,Munta tamu king dagat. (Let's go to the sea.),audio/0398_dagat.mp3
+w0399,4,Weather & Nature,pampang,riverbank / shore,noun,PAHM-pahng,Atiu king pampang. (It's by the riverbank.),audio/0399_pampang.mp3
+w0400,4,Weather & Nature,tanaman,plant,noun,tah-NAH-mahn,Dakal kung tanaman. (I have many plants.),audio/0400_tanaman.mp3
+w0401,5,Body Parts,katawan,body,noun,kah-TAH-wahn,Masakit ing katawan ku. (My body aches.),audio/0401_katawan.mp3
+w0402,5,Body Parts,buntuk,head,noun,BOON-took,Masakit ing buntuk ku. (My head hurts.),audio/0402_buntuk.mp3
+w0403,5,Body Parts,buak,hair,noun,BOO-ahk,Matuling ing buak mu. (Your hair is black.),audio/0403_buak.mp3
+w0404,5,Body Parts,lupa / we,face,noun,LOO-pah,Maglupa yang ima na. (He/She looks like their mother.),audio/0404_lupa.mp3
+w0405,5,Body Parts,kanwan,forehead,noun,KAHN-wahn,Malapad ing kanwan na. (His/Her forehead is wide.),audio/0405_kanwan.mp3
+w0406,5,Body Parts,mata,eye,noun,MAH-tah,Malino ing mata ku. (My eyes are clear.),audio/0406_mata.mp3
+w0407,5,Body Parts,kile,eyebrow,noun,KEE-leh,Makapal ing kile na. (His/Her eyebrows are thick.),audio/0407_kile.mp3
+w0408,5,Body Parts,balugbug,ear,noun,bah-LOOG-boog,Masakit ing balugbug ku. (My ear hurts.),audio/0408_balugbug.mp3
+w0409,5,Body Parts,arung,nose,noun,AH-roong,Matangus ing arung na. (His/Her nose is prominent.),audio/0409_arung.mp3
+w0410,5,Body Parts,pisngi,cheek,noun,PEES-ngee,Malutu ing pisngi na. (His/Her cheeks are red.),audio/0410_pisngi.mp3
+w0411,5,Body Parts,asbuk,mouth,noun,AHS-book,Ibuka mu ing asbuk mu. (Open your mouth.),audio/0411_asbuk.mp3
+w0412,5,Body Parts,labi,lip,noun,LAH-bee,Malutu ing labi na. (His/Her lips are red.),audio/0412_labi.mp3
+w0413,5,Body Parts,ipan,tooth,noun,EE-pahn,Masakit ing ipan ku. (My tooth hurts.),audio/0413_ipan.mp3
+w0414,5,Body Parts,dila,tongue,noun,DEE-lah,"Mapali, mepaltuk ing dila ku. (It's hot, my tongue got burned.)",audio/0414_dila.mp3
+w0415,5,Body Parts,baba,chin,noun,BAH-bah,Atiu king baba na. (It's on his/her chin.),audio/0415_baba.mp3
+w0416,5,Body Parts,batal,neck,noun,BAH-tahl,Masakit ing batal ku. (My neck hurts.),audio/0416_batal.mp3
+w0417,5,Body Parts,pago,shoulder,noun,PAH-goh,Malapad ing pago na. (His/Her shoulders are broad.),audio/0417_pago.mp3
+w0418,5,Body Parts,takde,arm,noun,TAHK-deh,Masikan ing takde na. (His/Her arm is strong.),audio/0418_takde.mp3
+w0419,5,Body Parts,siku,elbow,noun,SEE-koo,Atukku ing siku ku. (I bumped my elbow.),audio/0419_siku.mp3
+w0420,5,Body Parts,gamet / gamat,hand,noun,GAH-meht,Uwasan me ing gamat mu. (Wash your hands.),audio/0420_gamet.mp3
+w0421,5,Body Parts,taliri,finger,noun,tah-LEE-ree,Limang taliri. (Five fingers.),audio/0421_taliri.mp3
+w0422,5,Body Parts,kuku,fingernail / toenail,noun,KOO-koo,Pututan mu la reng kuku mu. (Cut your nails.),audio/0422_kuku.mp3
+w0423,5,Body Parts,salu,chest,noun,SAH-loo,Masakit ing salu ku. (My chest hurts.),audio/0423_salu.mp3
+w0424,5,Body Parts,pusu,heart,noun,POO-soo,Masikan ing pusu na. (His/Her heart is strong.),audio/0424_pusu.mp3
+w0425,5,Body Parts,atyan,stomach / belly,noun,AHT-yahn,Masakit ing atyan ku. (My stomach hurts.),audio/0425_atyan.mp3
+w0426,5,Body Parts,gulu,back (of body),noun,GOO-loo,Masakit ing gulu ku. (My back hurts.),audio/0426_gulu.mp3
+w0427,5,Body Parts,awang / awakan,waist,noun,AH-wahng,Malati ing awakan na. (His/Her waist is small.),audio/0427_awang.mp3
+w0428,5,Body Parts,buldit,buttocks,noun,BOOL-deet,Masakit ing buldit ku kaka-lukluk. (My rear hurts from sitting.),audio/0428_buldit.mp3
+w0429,5,Body Parts,puwad / paa,thigh / leg,noun,POO-wahd,Masakit ing puwad ku. (My thigh hurts.),audio/0429_puwad.mp3
+w0430,5,Body Parts,tud,knee,noun,tood,Masakit ing tud ku. (My knee hurts.),audio/0430_tud.mp3
+w0431,5,Body Parts,bitis,leg / foot,noun,BEE-tees,Mapali ing bitis ku. (My feet are hot.),audio/0431_bitis.mp3
+w0432,5,Body Parts,sukung,heel,noun,SOO-koong,Masakit ing sukung ku. (My heel hurts.),audio/0432_sukung.mp3
+w0433,5,Body Parts,daya,blood,noun,DAH-yah,Malutu ing daya. (Blood is red.),audio/0433_daya.mp3
+w0434,5,Body Parts,butul,bone,noun,BOO-tool,Matibe ing butul. (The bone is strong.),audio/0434_butul.mp3
+w0435,5,Body Parts,balat,skin,noun,BAH-laht,Malinis ing balat na. (His/Her skin is clear.),audio/0435_balat.mp3
+w0436,5,Health & Medical,sakit / masakit,pain / sick / painful,noun / adjective,SAH-keet,Masakit ya i Tatang. (Father is sick.),audio/0436_sakit.mp3
+w0437,5,Health & Medical,lagnat / lagnaten,fever,noun / verb,LAHG-naht,Atin yang lagnat ing anak. (The child has a fever.),audio/0437_lagnat.mp3
+w0438,5,Health & Medical,ubo,cough,noun / verb,OO-boh,Atin kung ubo. (I have a cough.),audio/0438_ubo.mp3
+w0439,5,Health & Medical,sipun,cold / runny nose,noun,SEE-poon,Atin yang sipun. (He/She has a cold.),audio/0439_sipun.mp3
+w0440,5,Health & Medical,sugat,wound / cut,noun,SOO-gaht,Linisan me ing sugat. (Clean the wound.),audio/0440_sugat.mp3
+w0441,5,Health & Medical,pasa,bruise,noun,PAH-sah,Atin yang pasa king takde. (He/She has a bruise on the arm.),audio/0441_pasa.mp3
+w0442,5,Health & Medical,lutu / paltuk,burn / blister,noun,LOO-too,Mepaltuk ing gamat ku. (My hand got burned.),audio/0442_lutu.mp3
+w0443,5,Health & Medical,liyu / malilyu,dizzy / nausea,adjective / verb,LEE-yoo,Malilyu ku. (I feel dizzy.),audio/0443_liyu.mp3
+w0444,5,Health & Medical,suka / manyuka,to vomit,verb,SOO-kah,Root: suka. Meniuka ya napun. (He/She vomited yesterday.),audio/0444_suka.mp3
+w0445,5,Health & Medical,panas / mapanas,hot / feverish,adjective,PAH-nahs,Mapanas ing buntuk na. (His/Her head is hot/feverish.),audio/0445_panas.mp3
+w0446,5,Health & Medical,panlalamig,chills,noun,pahn-lah-LAH-meeg,Daramdaman ku ing panlalamig. (I feel chills.),audio/0446_panlalamig.mp3
+w0447,5,Health & Medical,panu,fungal skin spot,noun,PAH-noo,Atin yang panu. (He/She has skin spots.),audio/0447_panu.mp3
+w0448,5,Health & Medical,gatas / gatal,itch / itchy,noun / adjective,GAH-tahs,Magatal ing balat ku. (My skin is itchy.),audio/0448_gatas.mp3
+w0449,5,Health & Medical,alergi,allergy,noun,ah-LEHR-gee,Atin kung alergi. (I have an allergy.),audio/0449_alergi.mp3
+w0450,5,Health & Medical,panulu,medicine,noun,pah-NOO-loo,Minum kang panulu. (Take your medicine.),audio/0450_panulu.mp3
+w0451,5,Health & Medical,ospital,hospital,noun,ohs-PEE-tahl,Munta tamu king ospital. (Let's go to the hospital.),audio/0451_ospital.mp3
+w0452,5,Health & Medical,klinika,clinic,noun,klee-NEE-kah,Atiu king klinika ing doktor. (The doctor is at the clinic.),audio/0452_klinika.mp3
+w0453,5,Health & Medical,botika,pharmacy,noun,boh-TEE-kah,Sali kang panulu king botika. (Buy medicine at the pharmacy.),audio/0453_botika.mp3
+w0454,5,Health & Medical,masikan,strong / healthy,adjective,mah-SEE-kahn,Masikan na ku. (I am strong/healthy now.),audio/0454_masikan.mp3
+w0455,5,Health & Medical,maina,weak,adjective,mah-EE-nah,Maina ing katawan ku. (My body is weak.),audio/0455_maina.mp3
+w0456,5,Health & Medical,mayap,well / good / healed,adjective,MAH-yahp,Mayap na ku. (I am well now.),audio/0456_mayap.mp3
+w0457,5,Health & Medical,mangaplas / mangatas,shortness of breath,verb / noun,mah-NGAHP-lahs,Mangasakitan yang mag-inawa. (Having trouble breathing.),audio/0457_mangaplas.mp3
+w0458,5,Health & Medical,inawa / mag-inawa,breath / to breathe,noun / verb,ee-NAH-wah,Root: inawa. Mag-inawa kang malalam. (Take a deep breath.),audio/0458_inawa.mp3
+w0459,5,Health & Medical,pagal / mapagal,tired / fatigued,adjective,PAH-gahl,Mapagal na ku. (I am tired already.),audio/0459_pagal.mp3
+w0460,5,Health & Medical,matudtud / tutunduk,sleepy,adjective,mah-TOOD-tood,Tutunduk na ku. (I am feeling sleepy.),audio/0460_matudtud.mp3
+w0461,5,Feelings & Emotions,panamdam,feeling / emotion,noun,pah-NAHM-dahm,Nanu ing panamdam mu? (How are you feeling?),audio/0461_panamdam.mp3
+w0462,5,Feelings & Emotions,masaya,happy / glad,adjective,mah-SAH-yah,Masaya ku ngeni. (I am happy today.),audio/0462_masaya.mp3
+w0463,5,Feelings & Emotions,tula / matula,joy / joyful,noun / adjective,TOO-lah,Matula ku king balita mu. (I am joyful about your news.),audio/0463_tula.mp3
+w0464,5,Feelings & Emotions,lungkut / malungkut,sadness / sad,noun / adjective,LOONG-koot,E ka malungkut. (Don't be sad.),audio/0464_lungkut.mp3
+w0465,5,Feelings & Emotions,mua / mimua,anger / angry,noun / adjective,MOO-ah,Mimua ya kaku. (He/She is angry at me.),audio/0465_mua.mp3
+w0466,5,Feelings & Emotions,takut / matakut,fear / afraid,noun / adjective,TAH-koot,E ka matakut. (Don't be afraid.),audio/0466_takut.mp3
+w0467,5,Feelings & Emotions,gulat / megulat,shock / surprised,noun / adjective,GOO-laht,Megulat ku keka! (You surprised me!),audio/0467_gulat.mp3
+w0468,5,Feelings & Emotions,kaba / kakaba,nervous / anxious,noun / verb,KAH-bah,Kakaba ing salu ku. (My chest is pounding nervously.),audio/0468_kaba.mp3
+w0469,5,Feelings & Emotions,dina / marine,shy / embarrassed,adjective,DEE-nah,E ka marine. (Don't be shy.),audio/0469_dina.mp3
+w0470,5,Feelings & Emotions,pagasa,hope,noun,pah-GAH-sah,Atin pang pagasa. (There is still hope.),audio/0470_pagasa.mp3
+w0471,5,Feelings & Emotions,tiwala,trust,noun,tee-WAH-lah,Atin kung tiwala keka. (I trust you.),audio/0471_tiwala.mp3
+w0472,5,Feelings & Emotions,duda,doubt,noun / verb,DOO-dah,Ala kung duda. (I have no doubt.),audio/0472_duda.mp3
+w0473,5,Feelings & Emotions,inggit / mangit,envy / jealous,noun / verb,EENG-geet,E ka mangit. (Don't be envious.),audio/0473_inggit.mp3
+w0474,5,Feelings & Emotions,selos / magselos,jealousy (romantic),noun / verb,SEH-lohs,Magselos ya. (He/She is jealous.),audio/0474_selos.mp3
+w0475,5,Feelings & Emotions,pagsisi / magsisisi,regret,noun / verb,pahg-SEE-see,Root: sisi. Magsisisi ku. (I regret it.),audio/0475_pagsisi.mp3
+w0476,5,Feelings & Emotions,patawad / magpatawad,forgiveness / to forgive,noun / verb,pah-TAH-wahd,Patawaran mu ku. (Forgive me.),audio/0476_patawad.mp3
+w0477,5,Feelings & Emotions,awa / malunus,pity / compassion,noun / adjective,AH-wah,Malunus ku kaya. (I feel pity/compassion for him/her.),audio/0477_awa.mp3
+w0478,5,Feelings & Emotions,tampo / magtampo,sulking / hurt feelings,verb / noun,TAHM-poh,Magtampo ya kaku. (He/She is sulking at me.),audio/0478_tampo.mp3
+w0479,5,Feelings & Emotions,bilib / mangabilib,impressed / admiring,adjective,BEE-leeb,Bilib ku keka. (I am impressed with you.),audio/0479_bilib.mp3
+w0480,5,Feelings & Emotions,proud / mapagmalaki,proud,adjective,PROH-ood,Mapagmalaki ku keka. (I am proud of you.),audio/0480_proud.mp3
+w0481,5,Feelings & Emotions,mainip,impatient / bored,adjective,mah-EE-neep,Mainip na ku manaya. (I'm getting impatient waiting.),audio/0481_mainip.mp3
+w0482,5,Feelings & Emotions,masigla,energetic / lively,adjective,mah-SEEG-lah,Masigla ya ngeni. (He/She is lively today.),audio/0482_masigla.mp3
+w0483,5,Feelings & Emotions,tamad / matamad,lazy,adjective,TAH-mahd,Matamad ku ngeni. (I feel lazy today.),audio/0483_tamad.mp3
+w0484,5,Feelings & Emotions,sipag / masipag,diligent / hardworking,adjective,SEE-pahg,Masipag ya ing anak ku. (My child is hardworking.),audio/0484_sipag.mp3
+w0485,5,Feelings & Emotions,tapang / matapang,brave / courageous,adjective,TAH-pahng,Matapang yang tau. (He/She is a brave person.),audio/0485_tapang.mp3
+w0486,5,Feelings & Emotions,duwag / maruwag,cowardly,adjective,DOO-wahg,E ka maruwag. (Don't be cowardly.),audio/0486_duwag.mp3
+w0487,5,Feelings & Emotions,kalmado / tahimik,calm / peaceful,adjective,kahl-MAH-doh,Tahimik ing lub ku. (My mind/heart is peaceful.),audio/0487_kalmado.mp3
+w0488,5,Feelings & Emotions,malisya / mag-alala,worried,verb / adjective,mah-LEES-yah,E ka mag-alala. (Don't worry.),audio/0488_malisya.mp3
+w0489,5,Feelings & Emotions,pananabik / sabik,excited / eager,adjective,pah-nah-NAH-beek,Sabik na kung munta. (I am excited to go.),audio/0489_pananabik.mp3
+w0490,5,Feelings & Emotions,pagkabigo,disappointment,noun,pahg-kah-BEE-goh,Daramdaman ku ing pagkabigo. (I feel disappointed.),audio/0490_pagkabigo.mp3
+w0491,5,Feelings & Emotions,kontento,content / satisfied,adjective,kohn-TEHN-toh,Kontento na ku. (I am content.),audio/0491_kontento.mp3
+w0492,5,Feelings & Emotions,mapagkumbaba,humble,adjective,mah-pahg-koom-BAH-bah,Mapagkumbaba ya. (He/She is humble.),audio/0492_mapagkumbaba.mp3
+w0493,5,Feelings & Emotions,mayabang,arrogant / boastful,adjective,mah-YAH-bahng,E ka mayabang. (Don't be arrogant.),audio/0493_mayabang.mp3
+w0494,5,Feelings & Emotions,mabait,kind / good-hearted,adjective,mah-BAH-eet,Mabait la reng tau keni. (The people here are kind.),audio/0494_mabait.mp3
+w0495,5,Feelings & Emotions,masama / marok,bad / mean,adjective,mah-SAH-mah,Marok ing gawa na. (His/Her deed was bad.),audio/0495_masama.mp3
+w0496,5,Feelings & Emotions,malambing,affectionate / sweet,adjective,mah-LAHM-beeng,Malambing ing anak. (The child is affectionate.),audio/0496_malambing.mp3
+w0497,5,Feelings & Emotions,sumpung / masumpung,moody,adjective,SOOM-poong,Masumpung ya ngeni. (He/She is moody today.),audio/0497_sumpung.mp3
+w0498,5,Feelings & Emotions,manawa / maginhawa,comfortable / relieved,adjective,mah-NAH-wah,Maginhawa na ing panamdam ku. (I feel comfortable/relieved now.),audio/0498_manawa.mp3
+w0499,5,Feelings & Emotions,pangungulila,longing / homesickness,noun,pah-ngoo-ngoo-LEE-lah,Maramdam ing pangungulila. (Longing is felt.),audio/0499_pangungulila.mp3
+w0500,5,Feelings & Emotions,maluwalhati,blessed / serene,adjective,mah-loo-wahl-HAH-tee,Maluwalhati ing bie. (Life is blessed.),audio/0500_maluwalhati.mp3
+w0501,6,Colors,kukulay / kule,color,noun,koo-KOO-leye,Nanung paborito mung kule? (What is your favorite color?),audio/0501_kukulay.mp3
+w0502,6,Colors,maputi,white,adjective,mah-POO-tee,Maputi ing ulunan. (The blanket is white.),audio/0502_maputi.mp3
+w0503,6,Colors,matuling,black,adjective,mah-TOO-leeng,Matuling ing buak na. (His/Her hair is black.),audio/0503_matuling.mp3
+w0504,6,Colors,malutu,red,adjective,mah-LOO-too,Malutu ing sampaga. (The flower is red.),audio/0504_malutu.mp3
+w0505,6,Colors,asul / bughaw,blue,adjective,AH-sool,Asul ing banua. (The sky is blue.),audio/0505_asul.mp3
+w0506,6,Colors,berdi / aluntiang,green,adjective,BEHR-dee,Berdi la reng tanaman. (The plants are green.),audio/0506_berdi.mp3
+w0507,6,Colors,dilaw / madilaw,yellow,adjective,DEE-low,Madilaw ing sagin. (The banana is yellow.),audio/0507_dilaw.mp3
+w0508,6,Colors,kahel / dalandan,orange (color),adjective,KAH-hehl,Kahel ing kule na. (Its color is orange.),audio/0508_kahel.mp3
+w0509,6,Colors,ube / lila,purple / violet,adjective,OO-beh,Ube ing malan na. (His/Her shirt is purple.),audio/0509_ube.mp3
+w0510,6,Colors,rosas / kulay-rosas,pink,adjective,ROH-sahs,Rosas ing sapatu. (The shoes are pink.),audio/0510_rosas.mp3
+w0511,6,Colors,kape / kayumanggi,brown,adjective,KAH-peh,Kayumanggi ing balat. (The skin is brown.),audio/0511_kape.mp3
+w0512,6,Colors,abuhin / kulay-abo,gray,adjective,ah-BOO-heen,Abuhin la reng biga. (The clouds are gray.),audio/0512_abuhin.mp3
+w0513,6,Colors,gintu,gold,noun / adjective,GEEN-too,Gintu ing singsing. (The ring is gold.),audio/0513_gintu.mp3
+w0514,6,Colors,pilak,silver,noun / adjective,PEE-lahk,Pilak ing barya. (The coin is silver.),audio/0514_pilak.mp3
+w0515,6,Colors,malino / malinaw,clear / transparent,adjective,mah-LEE-noh,Malino ing danum. (The water is clear.),audio/0515_malino.mp3
+w0516,6,Descriptions & Qualities,maragul,big / large,adjective,mah-rah-GOOL,Maragul ing bale. (The house is big.),audio/0516_maragul.mp3
+w0517,6,Descriptions & Qualities,malati,small / little,adjective,mah-LAH-tee,Malati ing asu. (The dog is small.),audio/0517_malati.mp3
+w0518,6,Descriptions & Qualities,matas,tall / high,adjective,MAH-tahs,Matas ing pun-dutung. (The tree is tall.),audio/0518_matas.mp3
+w0519,6,Descriptions & Qualities,mababa,short / low,adjective,mah-BAH-bah,Mababa ing lamesa. (The table is low.),audio/0519_mababa.mp3
+w0520,6,Descriptions & Qualities,makaba,long,adjective,mah-KAH-bah,Makaba ing dalan. (The road is long.),audio/0520_makaba.mp3
+w0521,6,Descriptions & Qualities,makuyad,short (length),adjective,mah-KOO-yahd,Makuyad ing buak mu. (Your hair is short.),audio/0521_makuyad.mp3
+w0522,6,Descriptions & Qualities,malapad,wide / broad,adjective,mah-LAH-pahd,Malapad ing ilug. (The river is wide.),audio/0522_malapad.mp3
+w0523,6,Descriptions & Qualities,makitid,narrow,adjective,mah-KEE-teed,Makitid ing dalan. (The street is narrow.),audio/0523_makitid.mp3
+w0524,6,Descriptions & Qualities,mataba,fat / chubby,adjective,mah-TAH-bah,Mataba ya ing pug. (The pug is chubby.),audio/0524_mataba.mp3
+w0525,6,Descriptions & Qualities,payat / manipis,thin / slender,adjective,PAH-yaht,Manipis ing papel. (The paper is thin.),audio/0525_payat.mp3
+w0526,6,Descriptions & Qualities,makapal,thick,adjective,mah-KAH-pahl,Makapal ing libru. (The book is thick.),audio/0526_makapal.mp3
+w0527,6,Descriptions & Qualities,mabayat,heavy,adjective,mah-BAH-yaht,Mabayat ing kahun. (The box is heavy.),audio/0527_mabayat.mp3
+w0528,6,Descriptions & Qualities,maganaka / magaan,light (weight),adjective,mah-gah-NAH-kah,Magaan ing bag. (The bag is light.),audio/0528_maganaka.mp3
+w0529,6,Descriptions & Qualities,matibe,strong / durable,adjective,mah-TEE-beh,Matibe ing saken. (The vehicle is durable.),audio/0529_matibe.mp3
+w0530,6,Descriptions & Qualities,marupok,fragile / brittle,adjective,mah-ROO-pohk,Marupok ing basu. (The glass is fragile.),audio/0530_marupok.mp3
+w0531,6,Descriptions & Qualities,matigas,hard / stiff,adjective,mah-TEE-gahs,Matigas ing tinape. (The bread is hard.),audio/0531_matigas.mp3
+w0532,6,Descriptions & Qualities,malambot,soft,adjective,mah-LAHM-boht,Malambot ing unan. (The pillow is soft.),audio/0532_malambot.mp3
+w0533,6,Descriptions & Qualities,mataram,sharp,adjective,mah-TAH-rahm,Mataram ing kutsilyo. (The knife is sharp.),audio/0533_mataram.mp3
+w0534,6,Descriptions & Qualities,mapudpud,dull (blade),adjective,mah-POOD-pood,Mapudpud na ing sundang. (The blade is dull.),audio/0534_mapudpud.mp3
+w0535,6,Descriptions & Qualities,mabilog,round,adjective,mah-BEE-lohg,Mabilog ing bola. (The ball is round.),audio/0535_mabilog.mp3
+w0536,6,Descriptions & Qualities,matulid,straight,adjective,mah-TOO-leed,Matulid ing guhit. (The line is straight.),audio/0536_matulid.mp3
+w0537,6,Descriptions & Qualities,baluktot,curved / bent,adjective,bah-LOOK-toht,Baluktot ing sanga. (The branch is curved.),audio/0537_baluktot.mp3
+w0538,6,Descriptions & Qualities,patag,flat / level,adjective,PAH-tahg,Patag ing gabun. (The ground is flat.),audio/0538_patag.mp3
+w0539,6,Descriptions & Qualities,malalam,deep,adjective,mah-LAH-lahm,Malalam ing ilug. (The river is deep.),audio/0539_malalam.mp3
+w0540,6,Descriptions & Qualities,mababaw,shallow,adjective,mah-BAH-bow,Mababaw ing danum. (The water is shallow.),audio/0540_mababaw.mp3
+w0541,6,Descriptions & Qualities,malinis,clean,adjective,mah-LEE-nees,Malinis ing kwarto. (The room is clean.),audio/0541_malinis.mp3
+w0542,6,Descriptions & Qualities,marinat / marinat,dirty,adjective,mah-REE-naht,Marinat la reng malan. (The clothes are dirty.),audio/0542_marinat.mp3
+w0543,6,Descriptions & Qualities,bayu,new,adjective,BAH-yoo,Bayu ing telepono. (The phone is new.),audio/0543_bayu.mp3
+w0544,6,Descriptions & Qualities,luma,old (object),adjective,LOO-mah,Luma na ing saken. (The vehicle is already old.),audio/0544_luma.mp3
+w0545,6,Descriptions & Qualities,katmu,full,adjective,KAHT-moo,Katmu ya ing basu. (The glass is full.),audio/0545_katmu.mp3
+w0546,6,Descriptions & Qualities,alang-laman,empty,adjective,AH-lahng LAH-mahn,Alang-laman ing bote. (The bottle is empty.),audio/0546_alang_laman.mp3
+w0547,6,Descriptions & Qualities,masanting,nice / good / handsome,adjective,mah-SAHN-teeng,Masanting ing obra. (The work is nice.),audio/0547_masanting.mp3
+w0548,6,Descriptions & Qualities,malagu,pretty / beautiful,adjective,mah-LAH-goo,Malagu ing dalaga. (The young woman is pretty.),audio/0548_malagu.mp3
+w0549,6,Descriptions & Qualities,matulala / makapangilabot,awful / eerie,adjective,mah-too-LAH-lah,Makapangilabot ing kuwento. (The story is eerie.),audio/0549_matulala.mp3
+w0550,6,Descriptions & Qualities,totoo / tutu,true / real,adjective,toh-TOH-oh,Tutu ing sinabi mu. (What you said is true.),audio/0550_totoo.mp3
+w0551,6,Descriptions & Qualities,mura,cheap / inexpensive,adjective,MOO-rah,Mura ing prutas keni. (The fruit here is cheap.),audio/0551_mura.mp3
+w0552,6,Descriptions & Qualities,mal / mahal,expensive / dear,adjective,mahl,Mahal ing saken. (The vehicle is expensive.),audio/0552_mal.mp3
+w0553,6,Descriptions & Qualities,mabilis,fast / quick,adjective,mah-BEE-lees,Mabilis yang lumakad. (He/She walks fast.),audio/0553_mabilis.mp3
+w0554,6,Descriptions & Qualities,mainayad,slow / gentle,adjective,mah-ee-NAH-yahd,Mainayad mung magmaneho. (Just drive slowly.),audio/0554_mainayad.mp3
+w0555,6,Descriptions & Qualities,husto / sakto,exact / enough / right,adjective,HOOS-toh,Sakto na ing pera. (The money is enough.),audio/0555_husto.mp3
+w0556,6,Descriptions & Qualities,kulang,lacking / insufficient,adjective,KOO-lahng,Kulang pa ing oras. (The time is still lacking.),audio/0556_kulang.mp3
+w0557,6,Descriptions & Qualities,sobra,excess / extra,adjective,SOHB-rah,Sobra ing lutu mu. (Your cooking is extra/too much.),audio/0557_sobra.mp3
+w0558,6,Descriptions & Qualities,dakál,many / much,adjective / quantifier,dah-KAHL,Dakál a tau. (Many people.),audio/0558_dakal.mp3
+w0559,6,Descriptions & Qualities,ditak,few / little,adjective / quantifier,DEE-tahk,Ditak mung asin. (Just a little salt.),audio/0559_ditak.mp3
+w0560,6,Descriptions & Qualities,ganap / kumpleto,complete,adjective,GAH-nahp,Kumpleto na ing listaan. (The list is complete.),audio/0560_ganap.mp3
+w0561,6,Descriptions & Qualities,kaparehu,same / equal,adjective,kah-pah-REH-hoo,Kaparehu la kule. (They have the same color.),audio/0561_kaparehu.mp3
+w0562,6,Descriptions & Qualities,aliwa,different / other,adjective,ah-LEE-wah,Aliwa ing buri ku. (What I want is different.),audio/0562_aliwa.mp3
+w0563,6,Descriptions & Qualities,malapit,near / close,adjective,mah-LAH-peet,Malapit ya ing tindahan. (The store is near.),audio/0563_malapit.mp3
+w0564,6,Descriptions & Qualities,marayu,far,adjective,mah-RAH-yoo,Marayu ing balen. (The town is far.),audio/0564_marayu.mp3
+w0565,6,Descriptions & Qualities,matulid / ustu,correct / proper,adjective,mah-TOO-leed,Ustu ing sagot mu. (Your answer is correct.),audio/0565_matulid.mp3
+w0566,6,Descriptions & Qualities,mali,wrong / incorrect,adjective,MAH-lee,Mali ing petsa. (The date is wrong.),audio/0566_mali.mp3
+w0567,6,Descriptions & Qualities,sikat / bantug,famous / well-known,adjective,SEE-kaht,Bantug ya ing restoran. (The restaurant is famous.),audio/0567_sikat.mp3
+w0568,6,Descriptions & Qualities,lihim / sikretu,secret,noun / adjective,LEE-heem,Sikretu mu ita. (That's just a secret.),audio/0568_lihim.mp3
+w0569,6,Descriptions & Qualities,malinawag,bright / clear,adjective,mah-lee-NAH-wahg,Malinawag ing sulu. (The lamp is bright.),audio/0569_malinawag.mp3
+w0570,6,Descriptions & Qualities,madalumdum,dark / dim,adjective,mah-dah-LOOM-doom,Madalumdum king kwarto. (It's dark in the room.),audio/0570_madalumdum.mp3
+w0571,6,Descriptions & Qualities,maingay,noisy,adjective,mah-EE-ngeye,Maingay king dalan. (It's noisy on the street.),audio/0571_maingay.mp3
+w0572,6,Descriptions & Qualities,tahimik,quiet / silent,adjective,tah-HEE-meek,Tahimik neng bengi. (It's quiet at night.),audio/0572_tahimik.mp3
+w0573,6,Descriptions & Qualities,maingat,careful,adjective,mah-EE-ngaht,Maingat kang mag-obra. (Be careful working.),audio/0573_maingat.mp3
+w0574,6,Descriptions & Qualities,pabaya,careless / negligent,adjective,pah-BAH-yah,E ka pabaya. (Don't be careless.),audio/0574_pabaya.mp3
+w0575,6,Descriptions & Qualities,magaling,skilled / smart,adjective,mah-GAH-leeng,Magaling yang mamilis. (He/She is skilled at chess.),audio/0575_magaling.mp3
+w0576,6,Descriptions & Qualities,mangmang,ignorant / clueless,adjective,MAHNG-mahng,E ku mangmang ken. (I'm not clueless about that.),audio/0576_mangmang.mp3
+w0577,6,Descriptions & Qualities,masanting-ugali,well-mannered,adjective,mah-SAHN-teeng oo-GAH-lee,Masayang-ugali ya. (He/She has a pleasant disposition.),audio/0577_masanting_ugali.mp3
+w0578,6,Descriptions & Qualities,magaspang,rough / coarse,adjective,mah-GAHS-pahng,Magaspang ing tabla. (The board is rough.),audio/0578_magaspang.mp3
+w0579,6,Descriptions & Qualities,makinis,smooth,adjective,mah-KEE-nees,Makinis ing salug. (The floor is smooth.),audio/0579_makinis.mp3
+w0580,6,Descriptions & Qualities,maligamgam,lukewarm,adjective,mah-lee-GAHM-gahm,Maligamgam ing danum. (The water is lukewarm.),audio/0580_maligamgam.mp3
+w0581,6,Descriptions & Qualities,mapagbigay,generous,adjective,mah-pahg-BEE-geye,Mapagbigay ya i Ima. (Mom is generous.),audio/0581_mapagbigay.mp3
+w0582,6,Descriptions & Qualities,makasarili,selfish,adjective,mah-kah-sah-REE-lee,E ka makasarili. (Don't be selfish.),audio/0582_makasarili.mp3
+w0583,6,Descriptions & Qualities,tapat,loyal / honest,adjective,TAH-paht,Tapat yang kaluguran. (He/She is a loyal friend.),audio/0583_tapat.mp3
+w0584,6,Descriptions & Qualities,mapanlinlang,deceptive,adjective,mah-pahn-LEEN-lahng,Mapanlinlang ya. (He/She is deceptive.),audio/0584_mapanlinlang.mp3
+w0585,6,Descriptions & Qualities,malaya,free / independent,adjective,mah-LAH-yah,Malaya tamu. (We are free.),audio/0585_malaya.mp3
+w0586,6,Descriptions & Qualities,masikip,tight / crowded,adjective,mah-SEE-keep,Masikip ing sapatu. (The shoes are tight.),audio/0586_masikip.mp3
+w0587,6,Descriptions & Qualities,maluwag,loose / spacious,adjective,mah-LOO-wahg,Maluwag ing malan. (The shirt is loose.),audio/0587_maluwag.mp3
+w0588,6,Descriptions & Qualities,maswerte,lucky,adjective,mahs-WEHR-teh,Maswerte ka ngeni. (You are lucky today.),audio/0588_maswerte.mp3
+w0589,6,Descriptions & Qualities,malas,unlucky,adjective,MAH-lahs,Malas ya napun. (He/She was unlucky yesterday.),audio/0589_malas.mp3
+w0590,6,Descriptions & Qualities,handa,ready,adjective,HAHN-dah,Handa na ku. (I am ready.),audio/0590_handa.mp3
+w0591,6,Descriptions & Qualities,abala,busy,adjective,ah-BAH-lah,Abala ku ngeni. (I am busy today.),audio/0591_abala.mp3
+w0592,6,Descriptions & Qualities,libre,free (available / no cost),adjective,LEEB-reh,Libre ka ba bukas? (Are you free tomorrow?),audio/0592_libre.mp3
+w0593,6,Descriptions & Qualities,payapa,peaceful,adjective,pah-YAH-pah,Payapa ing balen. (The town is peaceful.),audio/0593_payapa.mp3
+w0594,6,Descriptions & Qualities,magulu,chaotic / rowdy,adjective,mah-GOO-loo,Magulu king palengki. (It's chaotic at the market.),audio/0594_magulu.mp3
+w0595,6,Descriptions & Qualities,posible,possible,adjective,poh-SEEB-leh,Posible ita. (That is possible.),audio/0595_posible.mp3
+w0596,6,Descriptions & Qualities,imposible,impossible,adjective,eem-poh-SEEB-leh,Imposible ita. (That is impossible.),audio/0596_imposible.mp3
+w0597,6,Descriptions & Qualities,mahalaga,important,adjective,mah-hah-LAH-gah,Mahalaga ing pulung. (The meeting is important.),audio/0597_mahalaga.mp3
+w0598,6,Descriptions & Qualities,karaniwan,common / ordinary,adjective,kah-rah-NEE-wahn,Karaniwan mu ita. (That's just common.),audio/0598_karaniwan.mp3
+w0599,6,Descriptions & Qualities,pambihira,rare / extraordinary,adjective,pahm-bee-HEE-rah,Pambihira ing gawa na. (His/Her work is extraordinary.),audio/0599_pambihira.mp3
+w0600,6,Descriptions & Qualities,huli,final / last,adjective,HOO-lee,Iti ing huling pahina. (This is the final page.),audio/0600_huli.mp3
+w0601,7,Directions & Space,kaili,left,noun / direction,kah-EE-lee,Liku ka king kaili. (Turn left.),audio/0601_kaili.mp3
+w0602,7,Directions & Space,wanan,right,noun / direction,WAH-nahn,Liku ka king wanan. (Turn right.),audio/0602_wanan.mp3
+w0603,7,Directions & Space,diretso / matulid,straight ahead,adverb / adjective,dee-REHT-soh,Diretso ka mu. (Just go straight ahead.),audio/0603_diretso.mp3
+w0604,7,Directions & Space,norte / pangulu,north,noun,NOHR-teh,Munta kami king norte. (We are going north.),audio/0604_norte.mp3
+w0605,7,Directions & Space,sur / mauli,south,noun,soor,Atiu king mauli ing balen. (The town is in the south.),audio/0605_sur.mp3
+w0606,7,Directions & Space,aslagan / este,east,noun,ahs-LAH-gahn,Sisilang ing aldo king aslagan. (The sun rises in the east.),audio/0606_aslagan.mp3
+w0607,7,Directions & Space,albugan / weste,west,noun,ahl-BOO-gahn,Lulub ing aldo king albugan. (The sun sets in the west.),audio/0607_albugan.mp3
+w0608,7,Directions & Space,arapan / arap,front / in front of,noun / preposition,ah-RAH-pahn,Atiu king arapan ning bale. (It's in front of the house.),audio/0608_arapan.mp3
+w0609,7,Directions & Space,gulut / likod,back / behind,noun / preposition,GOO-loot,Atiu king gulut mu. (It's behind you.),audio/0609_gulut.mp3
+w0610,7,Directions & Space,babó / taas,above / on top / up,noun / preposition,bah-BOH,Atiu king babó ning lamesa. (It's on top of the table.),audio/0610_babo.mp3
+w0611,7,Directions & Space,lalam / baba,under / below / down,noun / preposition,LAH-lahm,Atiu king lalam ning silya. (It's under the chair.),audio/0611_lalam.mp3
+w0612,7,Directions & Space,lub / kilub,inside / within,noun / preposition,loob,Lumab ka king kilub. (Come inside.),audio/0612_lub.mp3
+w0613,7,Directions & Space,luwal / kiluwal,outside,noun / preposition,LOO-wahl,Atilu king kiluwal. (They are outside.),audio/0613_luwal.mp3
+w0614,7,Directions & Space,siping / lele,beside / next to,noun / preposition,SEE-peeng,Lukluk ka king siping ku. (Sit beside me.),audio/0614_siping.mp3
+w0615,7,Directions & Space,libutad,middle / center,noun / preposition,lee-BOO-tahd,Atiu king libutad. (It's in the middle.),audio/0615_libutad.mp3
+w0616,7,Directions & Space,pilatan,between,preposition,pee-LAH-tahn,King pilatan ning adwang bale. (Between the two houses.),audio/0616_pilatan.mp3
+w0617,7,Directions & Space,sepu / dulo,end / edge,noun,SEH-poo,Atiu king sepu ning dalan. (It's at the end of the road.),audio/0617_sepu.mp3
+w0618,7,Directions & Space,suli / suluk,corner (inside/room),noun,SOO-lee,Ilage mu king suluk. (Put it in the corner.),audio/0618_suli.mp3
+w0619,7,Directions & Space,tapat,across / directly opposite,preposition / noun,TAH-paht,Atiu king tapat ning simbahan. (It's across from the church.),audio/0619_tapat.mp3
+w0620,7,Directions & Space,lipat,across / other side,noun / verb,LEE-paht,Root: lipat. Lumipat ka king lipat. (Cross to the other side.),audio/0620_lipat.mp3
+w0621,7,Directions & Space,malapit,near / close to,adjective / preposition,mah-LAH-peet,Malapit mu keni. (It's just near here.),audio/0621_malapit.mp3
+w0622,7,Directions & Space,marayu,far from,adjective / preposition,mah-RAH-yoo,Marayu ya pa. (It's still far.),audio/0622_marayu.mp3
+w0623,7,Directions & Space,deretsong-dalan,direct route,noun,deh-REHT-sohng DAH-lahn,Iti ing deretsong dalan. (This is the direct route.),audio/0623_deretsong_dalan.mp3
+w0624,7,Directions & Space,liko / paliko,curve / turn,noun / verb,LEE-koh,Root: liko. Atin paliko king arapan. (There's a curve ahead.),audio/0624_liko.mp3
+w0625,7,Directions & Space,direksyun,direction,noun,dee-REHK-syoon,Insanu ing direksyun? (Which direction?),audio/0625_direksyun.mp3
+w0626,7,Places & Landmarks,lugar,place / location,noun,LOO-gahr,Malagu ing lugar a ini. (This place is pretty.),audio/0626_lugar.mp3
+w0627,7,Places & Landmarks,iskwela / pipagaralan,school,noun,ees-KWEH-lah,Munta ku king iskwela. (I'm going to school.),audio/0627_iskwela.mp3
+w0628,7,Places & Landmarks,simbahan,church,noun,seem-BAH-hahn,Magsimba kami king simbahan. (We worship at the church.),audio/0628_simbahan.mp3
+w0629,7,Places & Landmarks,munisipyo,town hall / city hall,noun,moo-nee-SEEP-yoh,Atiu king munisipyo ing opisina. (The office is at town hall.),audio/0629_munisipyo.mp3
+w0630,7,Places & Landmarks,banko,bank,noun,BAHN-koh,Munta ku king banko. (I'm going to the bank.),audio/0630_banko.mp3
+w0631,7,Places & Landmarks,opisina,office,noun,oh-pee-SEE-nah,Magobra ya king opisina. (He/She works at the office.),audio/0631_opisina.mp3
+w0632,7,Places & Landmarks,hotel / otel,hotel,noun,HOH-tehl,Matudtud kami king hotel. (We're sleeping at the hotel.),audio/0632_hotel.mp3
+w0633,7,Places & Landmarks,restoran,restaurant,noun,rehs-TOH-rahn,Mangan tamu king restoran. (Let's eat at the restaurant.),audio/0633_restoran.mp3
+w0634,7,Places & Landmarks,parke,park,noun,PAHR-keh,Mamasyal tamu king parke. (Let's stroll in the park.),audio/0634_parke.mp3
+w0635,7,Places & Landmarks,plasa,town plaza / square,noun,PLAH-sah,Mikit tamu king plasa. (Let's meet at the plaza.),audio/0635_plasa.mp3
+w0636,7,Places & Landmarks,mall / sentro,shopping mall / center,noun,mahll,Sali tamu king mall. (Let's shop at the mall.),audio/0636_mall.mp3
+w0637,7,Places & Landmarks,terminal,bus/jeepney terminal,noun,tehr-MEE-nahl,Nokarin ya ing terminal? (Where is the terminal?),audio/0637_terminal.mp3
+w0638,7,Places & Landmarks,paliparan / airport,airport,noun,pah-lee-PAH-rahn,Munta kami king paliparan. (We're going to the airport.),audio/0638_paliparan.mp3
+w0639,7,Places & Landmarks,pantalan / daungan,port / harbor,noun,pahn-TAH-lahn,Dinaung ya king pantalan. (It docked at the port.),audio/0639_pantalan.mp3
+w0640,7,Places & Landmarks,estasyun,station,noun,ehs-TAHS-yoon,Manaya ka king estasyun. (Wait at the station.),audio/0640_estasyun.mp3
+w0641,7,Places & Landmarks,gasolinahan,gas station,noun,gah-soh-lee-NAH-hahn,Magpakarga king gasolinahan. (Refuel at the gas station.),audio/0641_gasolinahan.mp3
+w0642,7,Places & Landmarks,probinsya / lalawigan,province,noun,proh-BEEN-syah,Ing lalawigan ning Pampanga. (The province of Pampanga.),audio/0642_probinsya.mp3
+w0643,7,Places & Landmarks,bansa,country / nation,noun,BAHN-sah,Ing bansa tamu. (Our country.),audio/0643_bansa.mp3
+w0644,7,Places & Landmarks,baryo / barangay,barangay / village,noun,BAHR-yoh,King baryo mi. (In our village.),audio/0644_baryo.mp3
+w0645,7,Places & Landmarks,eskinita,alley / narrow lane,noun,ehs-kee-NEE-tah,Lumab ka king eskinita. (Go through the alley.),audio/0645_eskinita.mp3
+w0646,7,Places & Landmarks,kalsada / highway,highway / paved road,noun,kahl-SAH-dah,Matrapik king kalsada. (There's traffic on the highway.),audio/0646_kalsada.mp3
+w0647,7,Places & Landmarks,tawiran,crosswalk / crossing,noun,tah-WEE-rahn,Lumab ka king tawiran. (Cross at the crosswalk.),audio/0647_tawiran.mp3
+w0648,7,Places & Landmarks,parada / paradahan,parking / waiting stop,noun,pah-RAH-dah,Nokarin ya ing paradahan? (Where is the parking/stop?),audio/0648_parada.mp3
+w0649,7,Places & Landmarks,panaderia,bakery,noun,pah-nah-deh-REE-ah,Sali kang tinape king panaderia. (Buy bread at the bakery.),audio/0649_panaderia.mp3
+w0650,7,Places & Landmarks,barberya,barbershop,noun,bahr-BEHR-yah,Magpagupit ku king barberya. (I'm getting a haircut at the barbershop.),audio/0650_barberya.mp3
+w0651,7,Places & Landmarks,silid-aklatan,library,noun,SEE-leed ahk-LAH-tahn,Mamasa ku king silid-aklatan. (I'm reading at the library.),audio/0651_silid_aklatan.mp3
+w0652,7,Places & Landmarks,museo,museum,noun,moo-SEH-oh,Munta tamu king museo. (Let's go to the museum.),audio/0652_museo.mp3
+w0653,7,Places & Landmarks,sinehan,movie theater / cinema,noun,see-NEH-hahn,Lumawe tamung sine. (Let's watch a movie.),audio/0653_sinehan.mp3
+w0654,7,Places & Landmarks,bukid,farm / field,noun,BOO-keed,Magobra la king bukid. (They work on the farm.),audio/0654_bukid.mp3
+w0655,7,Places & Landmarks,gubat / kakewan,forest / woods,noun,GOO-baht,Marakal a dutung king gubat. (There are many trees in the forest.),audio/0655_gubat.mp3
+w0656,7,Transportation,saken,vehicle / ride / car,noun,SAH-kehn,Atin kung saken. (I have a car/ride.),audio/0656_saken.mp3
+w0657,7,Transportation,kotse / awto,car / automobile,noun,KOHT-seh,Bayu ing kotse na. (His/Her car is new.),audio/0657_kotse.mp3
+w0658,7,Transportation,dyip,jeepney,noun,dyeep,Sake ka king dyip. (Ride the jeepney.),audio/0658_dyip.mp3
+w0659,7,Transportation,traysikel,tricycle,noun,treye-SEE-kehl,Mag-traysikel na ka mu. (Just take a tricycle.),audio/0659_traysikel.mp3
+w0660,7,Transportation,bus,bus,noun,boos,Munta kami king Maynila gamit ing bus. (We'll go to Manila by bus.),audio/0660_bus.mp3
+w0661,7,Transportation,tren,train,noun,trehn,Mabilis ing tren. (The train is fast.),audio/0661_tren.mp3
+w0662,7,Transportation,eroplanu,airplane,noun,eh-rohp-LAH-noo,Sake tamung eroplanu. (We'll ride an airplane.),audio/0662_eroplanu.mp3
+w0663,7,Transportation,bangka,boat,noun,BAHNG-kah,Munta kami king isla gamit ing bangka. (We'll go to the island by boat.),audio/0663_bangka.mp3
+w0664,7,Transportation,barko,ship,noun,BAHR-koh,Maragul ing barko. (The ship is big.),audio/0664_barko.mp3
+w0665,7,Transportation,bisikleta,bicycle,noun,bee-seek-LEH-tah,Magbisikleta ku neng abak. (I bike in the morning.),audio/0665_bisikleta.mp3
+w0666,7,Transportation,motorsiklo / motor,motorcycle,noun,moh-tohr-SEEK-loh,Mabilis ing motor na. (His/Her motorcycle is fast.),audio/0666_motorsiklo.mp3
+w0667,7,Transportation,taksi,taxi / cab,noun,TAHK-see,Sumake tamung taksi. (Let's take a taxi.),audio/0667_taksi.mp3
+w0668,7,Transportation,pasaheru,passenger,noun,pah-sah-HEH-roo,Dakal a pasaheru ngeni. (There are many passengers today.),audio/0668_pasaheru.mp3
+w0669,7,Transportation,tsuper / drayber,driver,noun,TSOO-pehr,Maingat ya ing tsuper. (The driver is careful.),audio/0669_tsuper.mp3
+w0670,7,Transportation,pamasahe,fare (transit cost),noun,pah-mah-SAH-heh,Magkanu ing pamasahe? (How much is the fare?),audio/0670_pamasahe.mp3
+w0671,7,Transportation,tiket,ticket,noun,TEE-keht,Sali kang tiket. (Buy a ticket.),audio/0671_tiket.mp3
+w0672,7,Transportation,maleta / bagahe,luggage / suitcase,noun,mah-LEH-tah,Mabayat ing maleta ku. (My suitcase is heavy.),audio/0672_maleta.mp3
+w0673,7,Transportation,mapa,map,noun,MAH-pah,Lumawe ka king mapa. (Look at the map.),audio/0673_mapa.mp3
+w0674,7,Transportation,gulung,wheel / tire,noun,GOO-loong,Flat ing gulung. (The tire is flat.),audio/0674_gulung.mp3
+w0675,7,Transportation,gasolina,gasoline / fuel,noun,gah-soh-LEE-nah,Kulangan king gasolina. (Running low on gas.),audio/0675_gasolina.mp3
+w0676,7,Travel & Verbs,biyahe / bumiyahe,trip / to travel,noun / verb,bee-YAH-heh,Root: biyahe. Bumiyahe kami bukas. (We're traveling tomorrow.),audio/0676_biyahe.mp3
+w0677,7,Travel & Verbs,sake / sumake,to ride / board,verb,SAH-keh,Root: sake. Sumake ka king dyip. (Board the jeepney.),audio/0677_sake.mp3
+w0678,7,Travel & Verbs,kuldas / kumuldas,to get off / alight,verb,KOOL-dahs,Root: kuldas. Kumuldas ka king kanto. (Get off at the corner.),audio/0678_kuldas.mp3
+w0679,7,Travel & Verbs,maneho / magmaneho,to drive,verb,mah-NEH-hoh,Root: maneho. Magmaneho ka nang maingat. (Drive carefully.),audio/0679_maneho.mp3
+w0680,7,Travel & Verbs,pasyal / mamasyal,to stroll / visit for leisure,verb,PAHS-yahl,Root: pasyal. Mamasyal tamu king Clark. (Let's visit/stroll at Clark.),audio/0680_pasyal.mp3
+w0681,7,Travel & Verbs,bisita / bisitan,to visit,verb,bee-SEE-tah,Root: bisita. Bisitan mu ku. (Visit me.),audio/0681_bisita.mp3
+w0682,7,Travel & Verbs,tumuloy,to continue / proceed,verb,too-MOO-loy,Root: tuloy. Tumuloy ka mu. (Just keep going/proceed.),audio/0682_tumuloy.mp3
+w0683,7,Travel & Verbs,liku / lumiku,to turn,verb,LEE-koo,Root: liku. Lumiku ka king wanan. (Turn right.),audio/0683_liku.mp3
+w0684,7,Travel & Verbs,tawid / tumawid,to cross (street),verb,TAH-weed,Root: tawid. Tumawid ka nang maingat. (Cross carefully.),audio/0684_tawid.mp3
+w0685,7,Travel & Verbs,sunud / sumunud,to follow,verb,SOO-nood,Root: sunud. Sumunud ka kaku. (Follow me.),audio/0685_sunud.mp3
+w0686,7,Travel & Verbs,tagal / mangtagal,to chase / pursue,verb,TAH-gahl,Root: tagal. Tinagal na ing saken. (He/She chased the vehicle.),audio/0686_tagal.mp3
+w0687,7,Travel & Verbs,labas / lumabas,to pass by / go out,verb,LAH-bahs,Root: labas. Lumabas ka keni. (Pass by here.),audio/0687_labas.mp3
+w0688,7,Travel & Verbs,lub / lulub,to enter / go in,verb,loob,Root: lub. Lulub ka king kwarto. (Enter the room.),audio/0688_lub.mp3
+w0689,7,Travel & Verbs,akyat / umakyat,to go up / climb,verb,AHK-yaht,Root: akyat. Umakyat ka king bunduk. (Climb the mountain.),audio/0689_akyat.mp3
+w0690,7,Travel & Verbs,baba / bumaba,to go down / descend,verb,BAH-bah,Root: baba. Bumaba ka keni. (Come down here.),audio/0690_baba.mp3
+w0691,7,Travel & Verbs,balik / bumalik,to return / come back,verb,BAH-leek,Root: balik. Bumalik ka bukas. (Come back tomorrow.),audio/0691_balik.mp3
+w0692,7,Travel & Verbs,parada / iparada,to park,verb,pah-RAH-dah,Root: parada. Iparada me keni. (Park it here.),audio/0692_parada.mp3
+w0693,7,Travel & Verbs,ligaw / maligaw,to get lost,verb / adjective,LEE-gow,Root: ligaw. E ku sana maligaw. (I hope I don't get lost.),audio/0693_ligaw.mp3
+w0694,7,Travel & Verbs,para / pumara,to stop a ride (hail),verb,PAH-rah,Root: para. Para pu! (Stop/pull over please!),audio/0694_para.mp3
+w0695,7,Travel & Verbs,hatid / ihatid,to drop off / escort,verb,HAH-teed,Root: hatid. Ihatid da ka. (I'll drop you off.),audio/0695_hatid.mp3
+w0696,7,Travel & Verbs,sundu / sunduan,to pick up (someone),verb,SOON-doo,Root: sundu. Sunduan da ka neng bengi. (I'll pick you up tonight.),audio/0696_sundu.mp3
+w0697,7,Travel & Verbs,trapik,traffic jam,noun,TRAH-peek,Matrapik ngeni. (There's traffic right now.),audio/0697_trapik.mp3
+w0698,7,Travel & Verbs,pasaporte,passport,noun,pah-sah-POHR-teh,Idala me ing pasaporte mu. (Bring your passport.),audio/0698_pasaporte.mp3
+w0699,7,Travel & Verbs,turista,tourist,noun,too-REES-tah,Dakal a turista king Pampanga. (There are many tourists in Pampanga.),audio/0699_turista.mp3
+w0700,7,Travel & Verbs,pala / balita,souvenir / pasalubong (context: dala),noun,PAH-lah,Atin kung dala keka. (I brought something for you.),audio/0700_pala.mp3
+w0701,8,Work & Business,obra / trabaho,work / job,noun,OHB-rah,Masanting ing obra ku. (My job is good.),audio/0701_obra.mp3
+w0702,8,Work & Business,negosyu,business,noun,neh-GOHS-yoo,Atin yang malating negosyu. (He/She has a small business.),audio/0702_negosyu.mp3
+w0703,8,Work & Business,kumpanya,company,noun,koom-PAHN-yah,Maragul ing kumpanya da. (Their company is big.),audio/0703_kumpanya.mp3
+w0704,8,Work & Business,amo / boss,boss / employer,noun,AH-moh,Mabait ya ing amo ku. (My boss is kind.),audio/0704_amo.mp3
+w0705,8,Work & Business,katrabaho,coworker / colleague,noun,kaht-rah-BAH-hoh,Mabait la reng katrabaho ku. (My coworkers are kind.),audio/0705_katrabaho.mp3
+w0706,8,Work & Business,suweldu,salary / wage,noun,soo-WEHL-doo,Kulang pa ing suweldu. (The salary is still not enough.),audio/0706_suweldu.mp3
+w0707,8,Work & Business,pulung,meeting,noun,POO-loong,Atin kaming pulung ngeni. (We have a meeting today.),audio/0707_pulung.mp3
+w0708,8,Work & Business,kontrata,contract,noun,kohn-TRAH-tah,Pirmahan me ing kontrata. (Sign the contract.),audio/0708_kontrata.mp3
+w0709,8,Work & Business,pirma / pumirma,signature / to sign,noun / verb,PEER-mah,Root: pirma. Pumirma ka keni. (Sign here.),audio/0709_pirma.mp3
+w0710,8,Work & Business,dokumento,document,noun,doh-koo-MEHN-toh,Idala me ing dokumento. (Bring the document.),audio/0710_dokumento.mp3
+w0711,8,Work & Business,ulat / report,report,noun,OO-laht,Isulat me ing report. (Write the report.),audio/0711_ulat.mp3
+w0712,8,Work & Business,proyekto,project,noun,proh-YEHK-toh,Mayari na ing proyekto. (The project is almost done.),audio/0712_proyekto.mp3
+w0713,8,Work & Business,iskedyul,schedule,noun,ees-KEHD-yool,Malwat ing iskedyul ku. (My schedule is packed.),audio/0713_iskedyul.mp3
+w0714,8,Work & Business,bakasyun,vacation / leave,noun,bah-KAHS-yoon,Magbakasyun kami bukas. (We're going on vacation tomorrow.),audio/0714_bakasyun.mp3
+w0715,8,Work & Business,kliyente,client / customer,noun,klee-YEHN-teh,Atiu na ing kliyente. (The client is here.),audio/0715_kliyente.mp3
+w0716,8,Work & Business,serbisyo,service,noun,sehr-BEES-yoh,Masanting ing serbisyo da. (Their service is good.),audio/0716_serbisyo.mp3
+w0717,8,Work & Business,mag-apply,to apply (for a job),verb,mahg ahpply,Root: apply. Mag-apply ku king kumpanya. (I'll apply at the company.),audio/0717_mag_apply.mp3
+w0718,8,Work & Business,magretiro,to retire,verb,mahg-reh-TEE-roh,Root: retiro. Magretiro na ya i Tatang. (Father is retiring.),audio/0718_magretiro.mp3
+w0719,8,Work & Business,magumpisa,to start / begin,verb,mah-goom-PEE-sah,Root: umpisa. Magumpisa na tamu. (Let's start now.),audio/0719_magumpisa.mp3
+w0720,8,Work & Business,mayari / yari,to finish / complete,verb / adjective,mah-YAH-ree,Root: yari. Mayari na ku. (I'm almost done.),audio/0720_mayari.mp3
+w0721,8,Work & Business,tagumpay,success,noun,tah-GOOM-peye,Malapit na ing tagumpay. (Success is near.),audio/0721_tagumpay.mp3
+w0722,8,Work & Business,pagkakamali,mistake / error,noun,pahg-kah-kah-MAH-lee,E ka matakut king pagkakamali. (Don't fear mistakes.),audio/0722_pagkakamali.mp3
+w0723,8,Work & Business,solusyun,solution,noun,soh-LOOS-yoon,Atin yang solusyun ini. (This has a solution.),audio/0723_solusyun.mp3
+w0724,8,Work & Business,problema,problem,noun,prohb-LEH-mah,Nanu ing problema? (What is the problem?),audio/0724_problema.mp3
+w0725,8,Work & Business,desisyun,decision,noun,deh-SEES-yoon,Mayap ing desisyun mu. (Your decision is good.),audio/0725_desisyun.mp3
+w0726,8,School & Study,klase,class,noun,KLAH-seh,Magsimula na ing klase. (Class is starting.),audio/0726_klase.mp3
+w0727,8,School & Study,aral / mag-aral,study / to study,noun / verb,AH-rahl,Root: aral. Mag-aral kang mabuti. (Study well.),audio/0727_aral.mp3
+w0728,8,School & Study,turu / magturu,to teach,verb,TOO-roo,Root: turu. Magturu ya king iskwela. (He/She teaches at school.),audio/0728_turu.mp3
+w0729,8,School & Study,libru / aklat,book,noun,LEEB-roo,Mamasa kung libru. (I am reading a book.),audio/0729_libru.mp3
+w0730,8,School & Study,kwaderno,notebook,noun,kwah-DEHR-noh,Sumulat ka king kwaderno. (Write in the notebook.),audio/0730_kwaderno.mp3
+w0731,8,School & Study,papel,paper,noun,PAH-pehl,Kuma kang papel. (Get some paper.),audio/0731_papel.mp3
+w0732,8,School & Study,lapis,pencil,noun,LAH-pees,Gamit kang lapis. (Use a pencil.),audio/0732_lapis.mp3
+w0733,8,School & Study,bolpen,ballpoint pen,noun,BOHL-pehn,Atin ka bang bolpen? (Do you have a pen?),audio/0733_bolpen.mp3
+w0734,8,School & Study,pambura,eraser,noun,pahm-BOO-rah,Pahiraman mu kung pambura. (Lend me an eraser.),audio/0734_pambura.mp3
+w0735,8,School & Study,pisara,blackboard / whiteboard,noun,pee-SAH-rah,Lumawe ka king pisara. (Look at the board.),audio/0735_pisara.mp3
+w0736,8,School & Study,leksyun / aralin,lesson,noun,LEHK-syoon,Madali ing aralin ngeni. (Today's lesson is easy.),audio/0736_leksyun.mp3
+w0737,8,School & Study,takdang-aralin,homework / assignment,noun,TAHK-dahng ah-RAH-leen,Gawan me ing takdang-aralin. (Do the homework.),audio/0737_takdang_aralin.mp3
+w0738,8,School & Study,pagsusulit / eksam,exam / test,noun,pahg-soo-SOO-leet,Atin kaming eksam bukas. (We have an exam tomorrow.),audio/0738_pagsusulit.mp3
+w0739,8,School & Study,grado / marka,grade / score,noun,GRAH-doh,Matas ing grado na. (His/Her grade is high.),audio/0739_grado.mp3
+w0740,8,School & Study,sagot / sumagot,answer / to answer,noun / verb,SAH-goht,Root: sagot. Sumagot ka king kutang. (Answer the question.),audio/0740_sagot.mp3
+w0741,8,School & Study,kutang / mangutang,question / to ask,noun / verb,KOO-tahng,Root: kutang. Atin kung kutang. (I have a question.),audio/0741_kutang.mp3
+w0742,8,School & Study,tanda / tandaan,to remember / note,verb,TAHN-dah,Root: tanda. Tandaan mu ini. (Remember this.),audio/0742_tanda.mp3
+w0743,8,School & Study,kalimutan,to forget,verb,kah-lee-MOO-tahn,Root: limut. E mu kakalimutan. (Don't forget.),audio/0743_kalimutan.mp3
+w0744,8,School & Study,isip / mag-isip,to think,verb,EE-seep,Root: isip. Mag-isip kang masalese. (Think carefully.),audio/0744_isip.mp3
+w0745,8,School & Study,kaintindihan,understanding / comprehension,noun,kah-een-teen-DEE-hahn,Malalam ing kaintindihan na. (His/Her understanding is deep.),audio/0745_kaintindihan.mp3
+w0746,8,School & Study,madali,easy,adjective,mah-DAH-lee,Madali mu ita. (That's just easy.),audio/0746_madali.mp3
+w0747,8,School & Study,masakit / mahirap,difficult / hard,adjective,mah-SAH-keet,Mahirap ing eksam. (The exam is hard.),audio/0747_masakit.mp3
+w0748,8,School & Study,matalino / mabyasa,smart / intelligent,adjective,mah-tah-LEE-noh,Mabyasa ya ing anak. (The child is smart.),audio/0748_matalino.mp3
+w0749,8,School & Study,salita / wika,language / word,noun,sah-LEE-tah,Ing salitang Kapampangan. (The Kapampangan language.),audio/0749_salita.mp3
+w0750,8,School & Study,diksyunaryo,dictionary,noun,deek-syoo-NAHR-yoh,Lumawe ka king diksyunaryo. (Look in the dictionary.),audio/0750_diksyunaryo.mp3
+w0751,8,Technology,kompyuter,computer,noun,kohm-PYOO-tehr,Magobra ku king kompyuter. (I work on the computer.),audio/0751_kompyuter.mp3
+w0752,8,Technology,selpon,cellphone / smartphone,noun,SEHL-pohn,Nokarin ya ing selpon ku? (Where is my cellphone?),audio/0752_selpon.mp3
+w0753,8,Technology,internet,internet,noun,een-TEHR-neht,Mabagal ing internet ngeni. (The internet is slow today.),audio/0753_internet.mp3
+w0754,8,Technology,mensahe / text,message / text,noun,mehn-SAH-heh,Nabasa ku ing mensahe mu. (I read your message.),audio/0754_mensahe.mp3
+w0755,8,Technology,tawag / tumawag,call / to call,noun / verb,TAH-wahg,Root: tawag. Tumawag ka kaku. (Call me.),audio/0755_tawag.mp3
+w0756,8,Technology,litratu,photo / picture,noun,leet-RAH-too,Malagu ing litratu mu. (Your photo is nice.),audio/0756_litratu.mp3
+w0757,8,Technology,bideo,video,noun,bee-DEH-oh,Lumawe tamung bideo. (Let's watch a video.),audio/0757_bideo.mp3
+w0758,8,Technology,kuryente,electricity / power,noun,koor-YEHN-teh,Ala pang kuryente. (There's still no power.),audio/0758_kuryente.mp3
+w0759,8,Technology,baterya,battery,noun,bah-TEHR-yah,Lowbat na ing baterya. (The battery is low.),audio/0759_baterya.mp3
+w0760,8,Technology,tsarger,charger,noun,TSAHR-gehr,Pahiraman mu kung tsarger. (Lend me a charger.),audio/0760_tsarger.mp3
+w0761,8,Technology,iskrin,screen,noun,EES-kreen,Maragul ing iskrin. (The screen is big.),audio/0761_iskrin.mp3
+w0762,8,Technology,pindot / pindutan,to press / click / button,verb / noun,PEEN-doht,Root: pindot. Pindutan me ini. (Press this.),audio/0762_pindot.mp3
+w0763,8,Technology,i-save / itabi,to save (a file),verb,ee SAH-veh,Root: tabi. Itabi me ing file. (Save the file.),audio/0763_i_save.mp3
+w0764,8,Technology,burahin / ilako,to delete / remove,verb,boo-RAH-heen,Root: lako. Ilako me iti. (Delete/remove this.),audio/0764_burahin.mp3
+w0765,8,Technology,ipasa / ipadala,to send,verb,ee-PAH-sah,Root: padala. Ipadala me kaku. (Send it to me.),audio/0765_ipasa.mp3
+w0766,8,Technology,tanggap / tanggapan,to receive,verb,TAHNG-gahp,Root: tanggap. Atanggap ku na. (I received it already.),audio/0766_tanggap.mp3
+w0767,8,Technology,hanap / manintun,to search / look for,verb,HAH-nahp,Root: tuntun. Manintun kung impormasyun. (I'm searching for info.),audio/0767_hanap.mp3
+w0768,8,Technology,impormasyun,information,noun,eem-pohr-MAHS-yoon,Mahalaga ing impormasyun. (The information is important.),audio/0768_impormasyun.mp3
+w0769,8,Technology,balita,news,noun,bah-LEE-tah,Nanu ing bayung balita? (What's the latest news?),audio/0769_balita.mp3
+w0770,8,Technology,radyo,radio,noun,RAHD-yoh,Makiramdam ku king radyo. (I'm listening to the radio.),audio/0770_radyo.mp3
+w0771,8,Technology,telebisyun,television,noun,teh-leh-BEES-yoon,Manalbe kung telebisyun. (I'm watching television.),audio/0771_telebisyun.mp3
+w0772,8,Technology,musika / kanta,music / song,noun,moo-SEE-kah,Masayang musika ini. (This is happy music.),audio/0772_musika.mp3
+w0773,8,Technology,sira / masira,broken / damaged,adjective / verb,SEE-rah,Root: sira. Masira ing kompyuter. (The computer is broken.),audio/0773_sira.mp3
+w0774,8,Technology,ayus / ayusan,to fix / repair,verb,AH-yoos,Root: ayus. Ayusan me ing saken. (Fix the car.),audio/0774_ayus.mp3
+w0775,8,Technology,bagu / i-update,to update / renew,verb,BAH-goo,Root: bagu. Baguan me ing app. (Update the app.),audio/0775_bagu.mp3
+w0776,8,Money & Shopping,pera / salapi,money / currency,noun,PEH-rah,Atin kung pera. (I have money.),audio/0776_pera.mp3
+w0777,8,Money & Shopping,pisu,peso,noun,PEE-soo,Dinalan a pisu. (One hundred pesos.),audio/0777_pisu.mp3
+w0778,8,Money & Shopping,barya,coin / loose change,noun,BAHR-yah,Atin ka bang barya? (Do you have small change?),audio/0778_barya.mp3
+w0779,8,Money & Shopping,sukli,change (from payment),noun,SOOK-lee,Nokarin ya ing sukli ku? (Where is my change?),audio/0779_sukli.mp3
+w0780,8,Money & Shopping,presyu / alaga,price / cost,noun,PREHS-yoo,Magkanu ing alaga na? (What is its price?),audio/0780_presyu.mp3
+w0781,8,Money & Shopping,diswento / bawas,discount,noun,dees-WEHN-toh,Atin bang bawas? (Is there a discount?),audio/0781_diswento.mp3
+w0782,8,Money & Shopping,tawad / tumawad,to haggle / bargain,verb,TAH-wahd,Root: tawad. Malyari bang tumawad? (Can I haggle?),audio/0782_tawad.mp3
+w0783,8,Money & Shopping,utang,debt / loan,noun,OO-tahng,Bayaran me ing utang mu. (Pay your debt.),audio/0783_utang.mp3
+w0784,8,Money & Shopping,ipon / mag-ipon,savings / to save money,noun / verb,EE-pohn,Root: ipon. Mag-ipon kang pera. (Save money.),audio/0784_ipon.mp3
+w0785,8,Money & Shopping,gastos / gumastos,expense / to spend,noun / verb,GAHS-tohs,Root: gastos. Maragul ing gastos. (The expense is big.),audio/0785_gastos.mp3
+w0786,8,Money & Shopping,kita / kumita,income / to earn,noun / verb,KEE-tah,Root: kita. Kumita yang dakal. (He/She earned a lot.),audio/0786_kita.mp3
+w0787,8,Money & Shopping,resibo,receipt,noun,reh-SEE-boh,Kuma kang resibo. (Get a receipt.),audio/0787_resibo.mp3
+w0788,8,Money & Shopping,pitaka,wallet,noun,pee-TAH-kah,Atiu king pitaka ku. (It's in my wallet.),audio/0788_pitaka.mp3
+w0789,8,Money & Shopping,tinda / magtinda,to sell / merchandise,verb / noun,TEEN-dah,Root: tinda. Magtinda yang prutas. (He/She sells fruit.),audio/0789_tinda.mp3
+w0790,8,Money & Shopping,mamili / pamili,to shop / groceries,verb / noun,mah-MEE-lee,Root: bili. Mamili kami king palengki. (We're shopping at the market.),audio/0790_mamili.mp3
+w0791,8,Money & Shopping,order / umorder,to order,verb / noun,OHR-dehr,Root: order. Umorder na tamu. (Let's order now.),audio/0791_order.mp3
+w0792,8,Money & Shopping,bayaran,to pay for,verb,bah-YAH-rahn,Root: bayad. Bayaran ku na. (I'll pay for it now.),audio/0792_bayaran.mp3
+w0793,8,Money & Shopping,hiram / manghiram,to borrow,verb,HEE-rahm,Root: hiram. Manghiram kung pera. (I'll borrow money.),audio/0793_hiram.mp3
+w0794,8,Money & Shopping,pautang / pahiram,to lend,verb,pah-OO-tahng,Root: hiram. Pahiraman mu ku. (Lend it to me.),audio/0794_pautang.mp3
+w0795,8,Money & Shopping,tubo / ganancia,profit,noun,TOO-boh,Masayang tubo ita. (That's a good profit.),audio/0795_tubo.mp3
+w0796,8,Money & Shopping,lugi / malugi,financial loss,noun / verb,LOO-gee,Root: lugi. Malugi ing negosyu. (The business is losing money.),audio/0796_lugi.mp3
+w0797,8,Money & Shopping,mayaman,rich / wealthy,adjective,mah-YAH-mahn,Mayaman ya ing kumpanya. (The company is wealthy.),audio/0797_mayaman.mp3
+w0798,8,Money & Shopping,kalulu / mahirap,poor,adjective,kah-LOO-loo,Saupan mu la reng kalulu. (Help the poor.),audio/0798_kalulu.mp3
+w0799,8,Money & Shopping,libreng / libre,free of charge,adjective,LEEB-rehng,Libre mu ini. (This is just free.),audio/0799_libreng.mp3
+w0800,8,Money & Shopping,kabuuan / total,total amount,noun,kah-boo-OO-ahn,Magkanu ing kabuuan? (How much is the total?),audio/0800_kabuuan.mp3
+w0801,9,Animals,asu,dog,noun,AH-soo,Mabait ya ing asu mi. (Our dog is friendly.),audio/0801_asu.mp3
+w0802,9,Animals,pusa,cat,noun,POO-sah,Matudtud ya ing pusa. (The cat is sleeping.),audio/0802_pusa.mp3
+w0803,9,Animals,ayup,bird,noun,AH-yoop,Susulapo ya ing ayup. (The bird is flying.),audio/0803_ayup.mp3
+w0804,9,Animals,damulag,carabao / water buffalo,noun,dah-MOO-lahg,Masikan ya ing damulag. (The carabao is strong.),audio/0804_damulag.mp3
+w0805,9,Animals,kabayu,horse,noun,kah-BAH-yoo,Mabilis yang mulayi ing kabayu. (The horse runs fast.),audio/0805_kabayu.mp3
+w0806,9,Animals,kambing,goat,noun,KAHM-beeng,Mangan yang dikut ing kambing. (The goat is eating grass.),audio/0806_kambing.mp3
+w0807,9,Animals,tupa,sheep,noun,TOO-pah,Maputi ya ing tupa. (The sheep is white.),audio/0807_tupa.mp3
+w0808,9,Animals,babi,pig,noun,BAH-bee,Mataba ya ing babi. (The pig is fat.),audio/0808_babi.mp3
+w0809,9,Animals,manuk,chicken,noun,MAH-nook,Atiu king bakuran ing manuk. (The chicken is in the yard.),audio/0809_manuk.mp3
+w0810,9,Animals,sisi,chick,noun,SEE-see,Malati la reng sisi. (The chicks are small.),audio/0810_sisi.mp3
+w0811,9,Animals,tandang,rooster,noun,TAHN-dahng,Kikilauk ya ing tandang. (The rooster is crowing.),audio/0811_tandang.mp3
+w0812,9,Animals,itik / bebe,duck,noun,EE-teek,Kakawe ya ing itik. (The duck is swimming.),audio/0812_itik.mp3
+w0813,9,Animals,dagis,mouse / rat,noun,DAH-gees,Atin dagis king bodega. (There is a mouse in the storage room.),audio/0813_dagis.mp3
+w0814,9,Animals,ubingan,snake,noun,oo-BEE-ngahn,Maragul ing ubingan. (The snake is big.),audio/0814_ubingan.mp3
+w0815,9,Animals,tugak,frog,noun,TOO-gahk,Luluksu ya ing tugak. (The frog is jumping.),audio/0815_tugak.mp3
+w0816,9,Animals,pau / pagong,turtle,noun,PAH-oo,Mainayad yang lumakad ing pau. (The turtle walks slowly.),audio/0816_pau.mp3
+w0817,9,Animals,buwaya,crocodile,noun,boo-WAH-yah,Katakut ing buwaya. (The crocodile is scary.),audio/0817_buwaya.mp3
+w0818,9,Animals,matsin / bakes,monkey,noun,MAHT-seen,Umakyat ya ing matsin. (The monkey is climbing.),audio/0818_matsin.mp3
+w0819,9,Animals,usa,deer,noun,OO-sah,Atin usa king gubat. (There are deer in the forest.),audio/0819_usa.mp3
+w0820,9,Animals,daga,rat,noun,DAH-gah,Mabilis ya ing daga. (The rat is fast.),audio/0820_daga.mp3
+w0821,9,Animals,ipan / lipan,centipede,noun,EE-pahn,Maingat ka king lipan. (Watch out for the centipede.),audio/0821_ipan.mp3
+w0822,9,Animals,paniki,bat,noun,pah-NEE-kee,Susulapo la reng paniki neng bengi. (Bats fly at night.),audio/0822_paniki.mp3
+w0823,9,Animals,tuko,gecko,noun,TOO-koh,Matni ya ing tuko. (The gecko is loud.),audio/0823_tuko.mp3
+w0824,9,Animals,butiki,house lizard,noun,boo-TEE-kee,Atiu king dingding ing butiki. (The lizard is on the wall.),audio/0824_butiki.mp3
+w0825,9,Animals,hipun / ulang,shrimp / prawn,noun,HEE-poon,Manyaman ing ulang. (The prawn is delicious.),audio/0825_hipun.mp3
+w0826,9,Animals,emas / alimasag,crab,noun,EH-mahs,Sali tamung alimasag. (Let's buy crab.),audio/0826_emas.mp3
+w0827,9,Animals,pusit,squid,noun,POO-seet,Lutu kang pusit. (Cook squid.),audio/0827_pusit.mp3
+w0828,9,Animals,talaba,oyster,noun,tah-LAH-bah,Dakal a talaba king pampang. (There are many oysters by the shore.),audio/0828_talaba.mp3
+w0829,9,Animals,suso,snail,noun,SOO-soh,Mainayad ya ing suso. (The snail is slow.),audio/0829_suso.mp3
+w0830,9,Animals,paruparu,butterfly,noun,pah-roo-PAH-roo,Malagu ya ing paruparu. (The butterfly is pretty.),audio/0830_paruparu.mp3
+w0831,9,Animals,lamuk,mosquito,noun,LAH-mook,Dakal a lamuk neng bengi. (There are many mosquitoes at night.),audio/0831_lamuk.mp3
+w0832,9,Animals,lango,fly (insect),noun,LAH-ngoh,Palayasan me ing lango. (Shoo the fly away.),audio/0832_lango.mp3
+w0833,9,Animals,panas / langgam,ant,noun,PAH-nahs,Dakal a panas king lamesa. (There are many ants on the table.),audio/0833_panas.mp3
+w0834,9,Animals,gagamba / babagwa,spider,noun,gah-GAHM-bah,Atin babagwa king suluk. (There is a spider in the corner.),audio/0834_gagamba.mp3
+w0835,9,Animals,bubuyug,bee,noun,boo-BOO-yoog,Atin bubuyug king sampaga. (There is a bee on the flower.),audio/0835_bubuyug.mp3
+w0836,9,Plants & Trees,dutung / pun-dutung,tree / wood,noun,DOO-toong,Matas ing pun-dutung. (The tree is tall.),audio/0836_dutung.mp3
+w0837,9,Plants & Trees,bulung,leaf,noun,BOO-loong,Berdi la reng bulung. (The leaves are green.),audio/0837_bulung.mp3
+w0838,9,Plants & Trees,sampaga,flower,noun,sahm-PAH-gah,Mabango ing sampaga. (The flower is fragrant.),audio/0838_sampaga.mp3
+w0839,9,Plants & Trees,sanga,branch,noun,SAH-ngah,Mekaputut ing sanga. (The branch broke.),audio/0839_sanga.mp3
+w0840,9,Plants & Trees,uyat,root,noun,OO-yaht,Malalam ing uyat ning dutung. (The tree's roots are deep.),audio/0840_uyat.mp3
+w0841,9,Plants & Trees,butul,seed,noun,BOO-tool,Tanan me ing butul. (Plant the seed.),audio/0841_butul.mp3
+w0842,9,Plants & Trees,dikut,grass / weed,noun,DEE-koot,Makaba na ing dikut. (The grass is long now.),audio/0842_dikut.mp3
+w0843,9,Plants & Trees,kuwayan,bamboo,noun,koo-WAH-yahn,Matibe ing kuwayan. (Bamboo is sturdy.),audio/0843_kuwayan.mp3
+w0844,9,Plants & Trees,ungut,coconut / coconut tree,noun,OO-ngoot,Manyaman ing danum ning ungut. (Coconut water is delicious.),audio/0844_ungut.mp3
+w0845,9,Plants & Trees,pale,rice plant / unhusked rice,noun,PAH-leh,Masanting ing pale king bukid. (The rice crop in the field is good.),audio/0845_pale.mp3
+w0846,9,Plants & Trees,atbu,sugarcane,noun,AHT-boo,Mayumu ing atbu. (Sugarcane is sweet.),audio/0846_atbu.mp3
+w0847,9,Plants & Trees,mais,corn,noun,MAH-ees,Lutu kang mais. (Cook some corn.),audio/0847_mais.mp3
+w0848,9,Plants & Trees,kamote,sweet potato,noun,kah-MOH-teh,Ilaga me ing kamote. (Boil the sweet potato.),audio/0848_kamote.mp3
+w0849,9,Plants & Trees,kalabasa,squash / pumpkin,noun,kah-lah-BAH-sah,Atin kalabasa king hardin. (There is squash in the garden.),audio/0849_kalabasa.mp3
+w0850,9,Plants & Trees,talung,eggplant,noun,TAH-loong,Prito kang talung. (Fry some eggplant.),audio/0850_talung.mp3
+w0851,9,Plants & Trees,ampalaya,bitter melon,noun,ahm-pah-LAH-yah,Mapait ing ampalaya. (Bitter melon is bitter.),audio/0851_ampalaya.mp3
+w0852,9,Plants & Trees,sitaw,string beans,noun,SEE-tow,Gule a sitaw. (String bean dish.),audio/0852_sitaw.mp3
+w0853,9,Plants & Trees,papaya,papaya,noun,pah-PAH-yah,Lutu na ing papaya. (The papaya is ripe now.),audio/0853_papaya.mp3
+w0854,9,Plants & Trees,bayabas,guava,noun,bah-YAH-bahs,Kuma kang bayabas. (Get a guava.),audio/0854_bayabas.mp3
+w0855,9,Plants & Trees,sampalok,tamarind,noun,sahm-PAH-lohk,Maslam ing sampalok. (Tamarind is sour.),audio/0855_sampalok.mp3
+w0856,9,Plants & Trees,pinya,pineapple,noun,PEEN-yah,Mayumu ing pinya. (The pineapple is sweet.),audio/0856_pinya.mp3
+w0857,9,Plants & Trees,kape,coffee plant / bean,noun,KAH-peh,Tanan tamung kape. (Let's plant coffee.),audio/0857_kape.mp3
+w0858,9,Plants & Trees,balite,banyan / balete tree,noun,bah-LEE-teh,Maragul ing balite. (The balete tree is huge.),audio/0858_balite.mp3
+w0859,9,Plants & Trees,damu,moss / small weed,noun,DAH-moo,Dakal a damu king batu. (There is moss on the rock.),audio/0859_damu.mp3
+w0860,9,Plants & Trees,bunga,fruit / yield,noun,BOO-ngah,Dakal ing bunga ning mangga. (The mango tree has lots of fruit.),audio/0860_bunga.mp3
+w0861,9,Nature & Environment,kalikasan,nature,noun,kah-lee-KAH-sahn,Ingatan tamu ing kalikasan. (Let's take care of nature.),audio/0861_kalikasan.mp3
+w0862,9,Nature & Environment,batu,stone / rock,noun,BAH-too,Matigas ing batu. (The rock is hard.),audio/0862_batu.mp3
+w0863,9,Nature & Environment,balas,sand,noun,BAH-lahs,Maputi ing balas king dagat. (The sand at the sea is white.),audio/0863_balas.mp3
+w0864,9,Nature & Environment,burak / putik,mud,noun,BOO-rahk,Marinat ing burak. (The mud is dirty.),audio/0864_burak.mp3
+w0865,9,Nature & Environment,alikabok,dust,noun,ah-lee-KAH-bohk,Dakal a alikabok. (There is a lot of dust.),audio/0865_alikabok.mp3
+w0866,9,Nature & Environment,asuk,smoke,noun,AH-sook,Maragul ing asuk. (The smoke is thick.),audio/0866_asuk.mp3
+w0867,9,Nature & Environment,sapa,stream / creek,noun,SAH-pah,Malino ing danum king sapa. (The water in the creek is clear.),audio/0867_sapa.mp3
+w0868,9,Nature & Environment,danuman / lawa,lake,noun,dah-NOO-mahn,Tahimik ing lawa. (The lake is calm.),audio/0868_danuman.mp3
+w0869,9,Nature & Environment,talon,waterfall,noun,TAH-lohn,Malagu ing talon. (The waterfall is pretty.),audio/0869_talon.mp3
+w0870,9,Nature & Environment,isla / pulo,island,noun,EES-lah,Munta kami king isla. (We're going to the island.),audio/0870_isla.mp3
+w0871,9,Nature & Environment,kweba / yungib,cave,noun,KWEH-bah,Madalumdum king kweba. (It's dark in the cave.),audio/0871_kweba.mp3
+w0872,9,Nature & Environment,bayanihan,communal unity,noun,bah-yah-NEE-hahn,Bie ing bayanihan keni. (Communal unity is alive here.),audio/0872_bayanihan.mp3
+w0873,9,Nature & Environment,bulkan,volcano,noun,BOOL-kahn,Ing Bulkan Pinatubo. (Mount Pinatubo volcano.),audio/0873_bulkan.mp3
+w0874,9,Nature & Environment,abo,ash,noun,AH-boh,Dakal a abo napun. (There was a lot of ash yesterday.),audio/0874_abo.mp3
+w0875,9,Nature & Environment,alon,wave (water),noun,AH-lohn,Maragul ing alon. (The waves are big.),audio/0875_alon.mp3
+w0876,9,Nature & Environment,agos,current / flow,noun,AH-gohs,Masikan ing agos ning ilug. (The river current is strong.),audio/0876_agos.mp3
+w0877,9,Nature & Environment,buwan / bulan,moon,noun,BOO-wahn,Maslag ing bulan ngeni. (The moon is bright tonight.),audio/0877_buwan.mp3
+w0878,9,Nature & Environment,sinag,ray / beam of light,noun,SEE-nahg,Sinag ning aldo. (Rays of the sun.),audio/0878_sinag.mp3
+w0879,9,Nature & Environment,hamog,dew,noun,HAH-mohg,Atin hamog king bulung. (There is dew on the leaf.),audio/0879_hamog.mp3
+w0880,9,Nature & Environment,pagsikat,sunrise,noun,pahg-SEE-kaht,Malagu ing pagsikat ning aldo. (The sunrise is beautiful.),audio/0880_pagsikat.mp3
+w0881,9,Materials,bakal,iron / metal,noun,BAH-kahl,Matibe ing bakal. (Iron is strong.),audio/0881_bakal.mp3
+w0882,9,Materials,tanso,copper / bronze,noun,TAHN-soh,Singsing a tanso. (Copper ring.),audio/0882_tanso.mp3
+w0883,9,Materials,salamin,glass,noun,sah-LAH-meen,Marupok ing salamin. (Glass is fragile.),audio/0883_salamin.mp3
+w0884,9,Materials,plastik,plastic,noun,PLAHS-teek,Gamit kang supot a plastik. (Use a plastic bag.),audio/0884_plastik.mp3
+w0885,9,Materials,tela,cloth / fabric,noun,TEH-lah,Malambot ing tela. (The fabric is soft.),audio/0885_tela.mp3
+w0886,9,Materials,bulak,cotton,noun,BOO-lahk,Malinis ing bulak. (The cotton is clean.),audio/0886_bulak.mp3
+w0887,9,Materials,katad,leather,noun,KAH-tahd,Sapatu a katad. (Leather shoes.),audio/0887_katad.mp3
+w0888,9,Materials,goma,rubber,noun,GOH-mah,Goma ing gulung. (The tire is rubber.),audio/0888_goma.mp3
+w0889,9,Materials,semento,cement,noun,seh-MEHN-toh,Matigas na ing semento. (The cement is hard now.),audio/0889_semento.mp3
+w0890,9,Materials,tabla,plank / lumber,noun,TAHB-lah,Kuma kang tabla. (Get a wooden plank.),audio/0890_tabla.mp3
+w0891,9,Materials,ladrilyo,brick,noun,lahd-REEL-yoh,Dingding a ladrilyo. (Brick wall.),audio/0891_ladrilyo.mp3
+w0892,9,Materials,paku,nail (hardware),noun,PAH-koo,Gamit kang paku. (Use a nail.),audio/0892_paku.mp3
+w0893,9,Materials,martilyo,hammer,noun,mahr-TEEL-yoh,Iabot mu ing martilyo. (Pass the hammer.),audio/0893_martilyo.mp3
+w0894,9,Materials,lagari,saw (tool),noun,lah-GAH-ree,Mataram ing lagari. (The saw is sharp.),audio/0894_lagari.mp3
+w0895,9,Materials,pintura,paint,noun,peen-TOO-rah,Maputi ing pintura. (The paint is white.),audio/0895_pintura.mp3
+w0896,9,Materials,kola / pandikit,glue / adhesive,noun,KOH-lah,Idikit mu gamit ing pandikit. (Stick it using glue.),audio/0896_kola.mp3
+w0897,9,Materials,lubid,thick rope,noun,LOO-beed,Matibe ing lubid. (The rope is strong.),audio/0897_lubid.mp3
+w0898,9,Materials,kawad / alambre,wire,noun,KAH-wahd,Pututan me ing alambre. (Cut the wire.),audio/0898_kawad.mp3
+w0899,9,Materials,uling,charcoal,noun,OO-leeng,Mangihaw tamung gamit ing uling. (Let's grill using charcoal.),audio/0899_uling.mp3
+w0900,9,Materials,gas / langis,oil / petroleum,noun,gahs,Atin langis king bote. (There is oil in the bottle.),audio/0900_gas.mp3
+w0901,10,Action Verbs,manibat / magumpisa,to start / originate from,verb,mah-NEE-baht,Root: ibat. Menibat ya king Angeles. (He/She came from Angeles.),audio/0901_manibat.mp3
+w0902,10,Action Verbs,magdala / idala,to bring / carry,verb,mahg-DAH-lah,Root: dala. Idala me ing libru. (Bring the book.),audio/0902_magdala.mp3
+w0903,10,Action Verbs,ibie / mamie,to give / hand over,verb,ee-BEE-eh,Root: bie. Mamie kang danum. (Give some water.),audio/0903_ibie.mp3
+w0904,10,Action Verbs,abalu,to find out / come to know,verb,ah-BAH-loo,Root: balu. Abalu ku na ing balita. (I found out the news.),audio/0904_abalu.mp3
+w0905,10,Action Verbs,ilage / ibili,to put / place,verb,ee-LAH-geh,Root: lage. Ilage mu king lamesa. (Put it on the table.),audio/0905_ilage.mp3
+w0906,10,Action Verbs,kunin / kuanan,to get / fetch,verb,KOO-neen,Root: kua. Kuanan me ing silya. (Fetch the chair.),audio/0906_kunin.mp3
+w0907,10,Action Verbs,igulis / iguhit,to draw / sketch,verb,ee-GOO-lees,Root: guhit. Iguhit me ing bale. (Draw the house.),audio/0907_igulis.mp3
+w0908,10,Action Verbs,ibuklat,to uncover / open wide,verb,ee-BOOK-laht,Root: buklat. Ibuklat me ing kahun. (Open the box.),audio/0908_ibuklat.mp3
+w0909,10,Action Verbs,isara / isarado,to shut / lock up,verb,ee-SAH-rah,Root: sara. Isara me ing tindahan. (Close the store.),audio/0909_isara.mp3
+w0910,10,Action Verbs,ituki / isama,to include / bring along,verb,ee-TOO-kee,Root: tuki. Ituki me i kuya. (Bring older brother along.),audio/0910_ituki.mp3
+w0911,10,Action Verbs,palitan / manalili,to change / replace,verb,pah-LEE-tahn,Root: lili. Manalili kang malan. (Change your clothes.),audio/0911_palitan.mp3
+w0912,10,Action Verbs,manintun,to look for / seek,verb,mah-NEEN-toon,Root: tuntun. Manintun kung obra. (I'm looking for a job.),audio/0912_manintun.mp3
+w0913,10,Action Verbs,akit / manakit,to spot / discover,verb,AH-keet,Root: akit. Akit ke ing susi. (I found the key.),audio/0913_akit.mp3
+w0914,10,Action Verbs,makiusap,to plead / ask nicely,verb,mah-kee-OO-sahp,Root: usap. Makiusap ka kaya. (Ask him/her nicely.),audio/0914_makiusap.mp3
+w0915,10,Action Verbs,magkwento,to tell a story,verb,mahg-KWEHN-toh,Root: kwento. Magkwento ka naman. (Tell a story too.),audio/0915_magkwento.mp3
+w0916,10,Action Verbs,tumula,to rejoice / be glad,verb,too-MOO-lah,Root: tula. Tumula la reng anak. (The kids rejoiced.),audio/0916_tumula.mp3
+w0917,10,Action Verbs,manangis,to cry / weep,verb,mah-NAH-ngees,Root: tangis. E ka manangis. (Don't cry.),audio/0917_manangis.mp3
+w0918,10,Action Verbs,umuli / muli,to return home,verb,oo-MOO-lee,Root: uli. Muli na kami. (We're heading home now.),audio/0918_umuli.mp3
+w0919,10,Action Verbs,maglako / ilako,to remove / clear away,verb,mahg-LAH-koh,Root: lako. Ilako me ing basura. (Remove the trash.),audio/0919_maglako.mp3
+w0920,10,Action Verbs,magbasa / pamasan,to read aloud / study,verb,mahg-BAH-sah,Root: basa. Pamasan me ini. (Read this.),audio/0920_magbasa.mp3
+w0921,10,Action Verbs,sumulat / isulat,to write down,verb,soo-MOO-laht,Root: sulat. Isulat me ing lagyu mu. (Write down your name.),audio/0921_sumulat.mp3
+w0922,10,Action Verbs,turan / ituru,to point at / teach,verb,TOO-rahn,Root: turu. Ituru mu ing dalan. (Point out the way.),audio/0922_turan.mp3
+w0923,10,Action Verbs,mamalita,to report / share news,verb,mah-mah-LEE-tah,Root: balita. Mamalita ya king radyo. (He/She reports on the radio.),audio/0923_mamalita.mp3
+w0924,10,Action Verbs,manalangin / magdasal,to pray,verb,mah-nah-LAH-ngeen,Root: dasal. Magdasal tamu. (Let's pray.),audio/0924_manalangin.mp3
+w0925,10,Action Verbs,magsimba,to attend church / mass,verb,mahg-SEEM-bah,Root: simba. Magsimba kami neng Domingo. (We go to church on Sunday.),audio/0925_magsimba.mp3
+w0926,10,Action Verbs,magdiwang,to celebrate,verb,mahg-DEE-wahng,Root: diwang. Magdiwang tamu! (Let's celebrate!),audio/0926_magdiwang.mp3
+w0927,10,Action Verbs,magkantang / kanta,to sing,verb,mahg-KAHN-tahng,Root: kanta. Kumanta ka. (Sing a song.),audio/0927_magkantang.mp3
+w0928,10,Action Verbs,tumerak / terak,to dance,verb,too-MEH-rahk,Root: terak. Tumerak tamu. (Let's dance.),audio/0928_tumerak.mp3
+w0929,10,Action Verbs,manalbe,to watch (a show/game),verb,mah-NAHL-beh,Root: albe. Manalbe tamung sine. (Let's watch a movie.),audio/0929_manalbe.mp3
+w0930,10,Action Verbs,lumuksu,to jump / leap,verb,loo-MOOK-soo,Root: luksu. Lumuksu ya ing asu. (The dog jumped.),audio/0930_lumuksu.mp3
+w0931,10,Action Verbs,tumanim / tanam,to plant,verb,too-MAH-neem,Root: tanam. Tanam tamung sampaga. (Let's plant flowers.),audio/0931_tumanim.mp3
+w0932,10,Action Verbs,pututan / mamutut,to cut / trim,verb,poo-TOO-tahn,Root: putut. Pututan me ing tali. (Cut the rope.),audio/0932_pututan.mp3
+w0933,10,Action Verbs,itugtug / ibuhos,to spill / pour out,verb,ee-TOOG-toog,Root: tugtug. E me itugtug ing danum. (Don't spill the water.),audio/0933_itugtug.mp3
+w0934,10,Action Verbs,ipakit,to show / display,verb,ee-PAH-keet,Root: akit. Ipakit mu kaku. (Show it to me.),audio/0934_ipakit.mp3
+w0935,10,Action Verbs,itagu,to hide / conceal,verb,ee-TAH-goo,Root: tagu. E mu itagu ing katutuan. (Don't hide the truth.),audio/0935_itagu.mp3
+w0936,10,Action Verbs,ingatan,to take care of / guard,verb,ee-NGAH-tahn,Root: ingat. Ingatan me ing sarili mu. (Take care of yourself.),audio/0936_ingatan.mp3
+w0937,10,Action Verbs,palakpakan,to applaud / clap,verb,pah-lahk-PAH-kahn,Root: palakpak. Palakpakan tamu la. (Let's applaud them.),audio/0937_palakpakan.mp3
+w0938,10,Action Verbs,maghintay / manaya,to wait patiently,verb,mahg-HEEN-teye,Root: panaya. Manaya ka saguli. (Wait a moment.),audio/0938_maghintay.mp3
+w0939,10,Action Verbs,magpaalam,to say goodbye / ask leave,verb,mahg-pah-AH-lahm,Root: paalam. Magpaalam na ku. (I'm saying goodbye now.),audio/0939_magpaalam.mp3
+w0940,10,Action Verbs,maging,to become,verb,MAH-geeng,Root: ging. Buri kung maging doktor. (I want to become a doctor.),audio/0940_maging.mp3
+w0941,10,Abstract Concepts,bie,life,noun,bee-EH',Masayang bie. (A happy life.),audio/0941_bie.mp3
+w0942,10,Abstract Concepts,kamatayan,death,noun,kah-mah-TAH-yahn,Ala yang katakut king kamatayan. (He/She has no fear of death.),audio/0942_kamatayan.mp3
+w0943,10,Abstract Concepts,katutuan,truth,noun,kah-too-TOO-ahn,Sabian mu ing katutuan. (Tell the truth.),audio/0943_katutuan.mp3
+w0944,10,Abstract Concepts,kalaraman,lie / falsehood,noun,kah-lah-RAH-mahn,Kalaraman ita. (That is a lie.),audio/0944_kalaraman.mp3
+w0945,10,Abstract Concepts,kabiasnan,wisdom / knowledge,noun,kah-bee-AHS-nahn,Maulaga ing kabiasnan. (Wisdom is valuable.),audio/0945_kabiasnan.mp3
+w0946,10,Abstract Concepts,isip / kaisipan,mind / thought,noun,EE-seep,Malalam ing kaisipan na. (His/Her thoughts are deep.),audio/0946_isip.mp3
+w0947,10,Abstract Concepts,diwa / espiritu,spirit / soul,noun,DEE-wah,Masikan ing diwa na. (His/Her spirit is strong.),audio/0947_diwa.mp3
+w0948,10,Abstract Concepts,kaladwa,soul,noun,kah-LAHD-wah,Malinis a kaladwa. (A pure soul.),audio/0948_kaladwa.mp3
+w0949,10,Abstract Concepts,oras / panaun,era / lifetime,noun,OH-rahs,King panaun tamu. (In our era.),audio/0949_oras.mp3
+w0950,10,Abstract Concepts,kapayapan,peace,noun,kah-pah-YAH-pahn,Buri tamu ing kapayapan. (We want peace.),audio/0950_kapayapan.mp3
+w0951,10,Abstract Concepts,kalayaan,freedom / liberty,noun,kah-lah-YAH-ahn,Mahalaga ing kalayaan. (Freedom is important.),audio/0951_kalayaan.mp3
+w0952,10,Abstract Concepts,katuliran / hustisya,justice / fairness,noun,kah-too-LEE-rahn,Ipaglaban ing katuliran. (Fight for justice.),audio/0952_katuliran.mp3
+w0953,10,Abstract Concepts,karapatan,right (entitlement),noun,kah-rah-PAH-tahn,Karapatan mu ita. (That is your right.),audio/0953_karapatan.mp3
+w0954,10,Abstract Concepts,tungkulin,duty / responsibility,noun,toong-KOO-leen,Gawan me ing tungkulin mu. (Do your duty.),audio/0954_tungkulin.mp3
+w0955,10,Abstract Concepts,batas,law / rule,noun,BAH-tahs,Sumunud ka king batas. (Follow the law.),audio/0955_batas.mp3
+w0956,10,Abstract Concepts,ugali,character / habit,noun,oo-GAH-lee,Masanting ya ugali. (He/She has good character.),audio/0956_ugali.mp3
+w0957,10,Abstract Concepts,kultura / kalinangan,culture / heritage,noun,kool-TOO-rah,Ing kalinangan ning Kapampangan. (Kapampangan culture.),audio/0957_kultura.mp3
+w0958,10,Abstract Concepts,kasalesayan,history,noun,kah-sah-leh-SAH-yahn,Malalam ing kasalesayan tamu. (Our history is deep.),audio/0958_kasalesayan.mp3
+w0959,10,Abstract Concepts,paninwala,belief / faith,noun,pah-neen-WAH-lah,Matibe ing paninwala na. (His/Her faith is strong.),audio/0959_paninwala.mp3
+w0960,10,Abstract Concepts,pangarap,dream / aspiration,noun,pah-NGAH-rahp,Tuparan me ing pangarap mu. (Fulfill your dream.),audio/0960_pangarap.mp3
+w0961,10,Abstract Concepts,kapalaran,fate / destiny,noun,kah-pah-LAH-rahn,Ing kapalaran ku. (My destiny.),audio/0961_kapalaran.mp3
+w0962,10,Abstract Concepts,suwerte,luck / fortune,noun,soo-WEHR-teh,Masanting a suwerte. (Good luck.),audio/0962_suwerte.mp3
+w0963,10,Abstract Concepts,dahilan / sangkan,reason / cause,noun,dah-HEE-lahn,Nanu ing sangkan? (What is the reason?),audio/0963_dahilan.mp3
+w0964,10,Abstract Concepts,resulta / bunga,result / outcome,noun,reh-SOOL-tah,Masanting ing resulta. (The result is good.),audio/0964_resulta.mp3
+w0965,10,Abstract Concepts,pagbabago,change / transformation,noun,pahg-bah-BAH-goh,Atin pagbabago ngeni. (There is change now.),audio/0965_pagbabago.mp3
+w0966,10,Abstract Concepts,halimbawa,example,noun,hah-leem-BAH-wah,Metung a halimbawa. (One example.),audio/0966_halimbawa.mp3
+w0967,10,Abstract Concepts,kahulugan,meaning / definition,noun,kah-hoo-LOO-gahn,Nanu ing kahulugan na? (What is its meaning?),audio/0967_kahulugan.mp3
+w0968,10,Abstract Concepts,paraan,way / method,noun,pah-RAH-ahn,Nanu ing paraan? (What is the method?),audio/0968_paraan.mp3
+w0969,10,Abstract Concepts,layunin / pakay,purpose / goal,noun,lah-YOO-neen,Nanu ing layunin mu? (What is your goal?),audio/0969_layunin.mp3
+w0970,10,Abstract Concepts,simula / umpisa,beginning,noun,see-MOO-lah,King simula. (At the beginning.),audio/0970_simula.mp3
+w0971,10,Abstract Concepts,wakas / sepu,ending / conclusion,noun,WAH-kahs,Ing wakas ning kwento. (The ending of the story.),audio/0971_wakas.mp3
+w0972,10,Abstract Concepts,pagkakaiba,difference,noun,pahg-kah-kah-EE-bah,Maragul ing pagkakaiba. (The difference is big.),audio/0972_pagkakaiba.mp3
+w0973,10,Abstract Concepts,pagkakaisa,unity,noun,pahg-kah-kah-EE-sah,Kailangan tamu ing pagkakaisa. (We need unity.),audio/0973_pagkakaisa.mp3
+w0974,10,Abstract Concepts,respeto / galang,respect,noun,rehs-PEH-toh,Atin yang galang. (He/She has respect.),audio/0974_respeto.mp3
+w0975,10,Abstract Concepts,panimula,introduction,noun,pah-nee-MOO-lah,Mayap a panimula. (A good introduction.),audio/0975_panimula.mp3
+w0976,10,Cultural Expressions,Mayap a oras,Good day / Good time,phrase,MAH-yahp ah OH-rahs,Mayap a oras kekayu! (Good day to you all!),audio/0976_mayap_a_oras.mp3
+w0977,10,Cultural Expressions,Luid ka!,Long live / May you prosper!,expression,loo-EED kah,"Luid ka, kabalen! (Prosper, fellow Kapampangan!)",audio/0977_luid_ka.mp3
+w0978,10,Cultural Expressions,Mekeni!,Come here! (iconic invitation),expression,meh-KEH-nee,"Mekeni, mangan tamu! (Come here, let's eat!)",audio/0978_mekeni.mp3
+w0979,10,Cultural Expressions,Maniaman!,So delicious!,expression,mah-NYA-mahn,Maniaman ing lutu! (The cooking is so delicious!),audio/0979_maniaman.mp3
+w0980,10,Cultural Expressions,Nanu ya?,What is it? / What happened?,phrase,NAH-noo yah,Nanu ya ita? (What is that?),audio/0980_nanu_ya.mp3
+w0981,10,Cultural Expressions,O sige,Okay / Alright then,expression,oh SEE-geh,"O sige, mikit tamu bukas. (Alright, see you tomorrow.)",audio/0981_o_sige.mp3
+w0982,10,Cultural Expressions,Ay naku!,Oh my goodness!,interjection,ehyeh NAH-koo,"Ay naku, malwat na! (Oh my, it's late already!)",audio/0982_ay_naku.mp3
+w0983,10,Cultural Expressions,Aruy!,Ouch!,interjection,AH-rooy,"Aruy, masakit ya! (Ouch, that hurts!)",audio/0983_aruy.mp3
+w0984,10,Cultural Expressions,Nanu kamo?,What did you say?,phrase,NAH-noo KAH-moh,Nanu kamo? E ku dimdam. (What did you say? I didn't hear.),audio/0984_nanu_kamo.mp3
+w0985,10,Cultural Expressions,Ala nang problema,No problem,phrase,AH-lah nahng prohb-LEH-mah,Ala nang problema ita. (That's no problem.),audio/0985_ala_nang_problema.mp3
+w0986,10,Cultural Expressions,E ku balu,I don't know,phrase,eh koo BAH-loo,E ku balu nung kapilan. (I don't know when.),audio/0986_e_ku_balu.mp3
+w0987,10,Cultural Expressions,Tutu ya?,Really? / Is it true?,phrase,TOO-too yah,Tutu ya ita? (Is that really true?),audio/0987_tutu_ya.mp3
+w0988,10,Cultural Expressions,Bahala na,Whatever happens / Leave it to fate,expression,bah-HAH-lah nah,Bahala na bukas. (Leave tomorrow to fate.),audio/0988_bahala_na.mp3
+w0989,10,Cultural Expressions,Dakal a salamat,Thank you very much,phrase,dah-KAHL ah sah-LAH-maht,Dakal a salamat pu! (Thank you very much!),audio/0989_dakal_a_salamat.mp3
+w0990,10,Cultural Expressions,Wala / Ala ita,Don't mention it / You're welcome,phrase,WAH-lah,"Ala ita, kaluguran. (Don't mention it, friend.)",audio/0990_wala.mp3
+w0991,10,Cultural Expressions,Pasku,Christmas,noun,PAHS-koo,Masayang Pasku! (Merry Christmas!),audio/0991_pasku.mp3
+w0992,10,Cultural Expressions,Bayung Banua,New Year,noun,BAH-yoong bah-NOO-ah,Masayang Bayung Banua! (Happy New Year!),audio/0992_bayung_banua.mp3
+w0993,10,Cultural Expressions,Piyesta / Fiesta,Town fiesta / festival,noun,pee-YEHS-tah,Piyesta king balen bukas. (Town fiesta tomorrow.),audio/0993_piyesta.mp3
+w0994,10,Cultural Expressions,Sisig,Sisig (iconic Kapampangan dish),noun,SEE-seeg,Manyaman ing sisig Pampanga. (Pampanga sisig is delicious.),audio/0994_sisig.mp3
+w0995,10,Cultural Expressions,Parol,Christmas star lantern,noun,pah-ROHL,Malagu la reng parol king San Fernando. (The lanterns in San Fernando are pretty.),audio/0995_parol.mp3
+w0996,10,Cultural Expressions,Bayanihan,Mutual community help,noun,bah-yah-NEE-hahn,Gawan tamu king bayanihan. (Let's do it in the spirit of bayanihan.),audio/0996_bayanihan.mp3
+w0997,10,Cultural Expressions,Malaus kayu!,Welcome! (Come in!),expression,mah-LAH-oos kah-YOO,Malaus kayu king bale mi! (Welcome to our home!),audio/0997_malaus_kayu.mp3
+w0998,10,Cultural Expressions,Salamat king Diyos,Thank God,phrase,sah-LAH-maht keeng DEE-yohs,"Salamat king Diyos, mayap na ku. (Thank God, I'm well now.)",audio/0998_salamat_king_diyos.mp3
+w0999,10,Cultural Expressions,Iingat ka parati,Always take care,phrase,ee-EE-ngaht kah pah-RAH-tee,Iingat ka parati king biyahe. (Always take care on the trip.),audio/0999_iingat_ka_parati.mp3
+w1000,10,Cultural Expressions,Mikit tamu pasibayu,Until we meet again,phrase,MEE-keet TAH-moo pah-see-BAH-yoo,"Mikit tamu pasibayu, kaluguran! (Until we meet again, friend!)",audio/1000_mikit_tamu_pasibayu.mp3
