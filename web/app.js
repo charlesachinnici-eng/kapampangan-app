@@ -350,13 +350,26 @@ function updateSidebarStats() {
 }
 
 // ---------- Navigation ----------
+function closeDrawer() {
+  $("#sidebar")?.classList.remove("open");
+  $("#sidebar-backdrop")?.classList.remove("open");
+}
+
+function toggleDrawer() {
+  const sb = $("#sidebar");
+  const bd = $("#sidebar-backdrop");
+  const isOpen = sb?.classList.toggle("open");
+  bd?.classList.toggle("open", Boolean(isOpen));
+}
+
 function setView(viewName, opts = {}) {
   stopActiveRecognition();
   state.view = viewName;
-  $$(".nav-item").forEach((btn) => {
+  $$(".nav-item, .bottom-nav-item").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.view === viewName);
   });
-  $("#sidebar")?.classList.remove("open");
+  closeDrawer();
+  window.scrollTo({ top: 0, behavior: "instant" });
 
   if (opts.lessonId) {
     state.activeLessonId = opts.lessonId;
@@ -532,7 +545,7 @@ function renderDashboard(root) {
     <div class="card">
       ${recentQuizzes.length === 0
         ? `<div class="muted" style="font-size:14px;">No quizzes completed yet. Take today's 10-question Daily Vocabulary Quiz to start your streak!</div>`
-        : `<table class="data-table">
+        : `<div class="table-scroll"><table class="data-table">
             <thead><tr><th>Date</th><th>Mode</th><th>Score</th><th>Accuracy</th></tr></thead>
             <tbody>
               ${recentQuizzes.map((q) => {
@@ -545,7 +558,7 @@ function renderDashboard(root) {
                 </tr>`;
               }).join("")}
             </tbody>
-          </table>`}
+          </table></div>`}
     </div>
   `;
 
@@ -989,7 +1002,7 @@ function renderQuizEngine(container, session, onComplete, onExit) {
             ${onExit ? `<button class="btn btn-primary" id="quiz-done-exit">Back to Quizzes</button>` : `<button class="btn btn-primary" id="quiz-done-units">Back to Lessons</button>`}
             <button class="btn btn-secondary" id="quiz-retry-btn">Try Another Set</button>
           </div>
-          <div style="text-align:left;border-top:1px solid var(--border);padding-top:16px;">
+          <div class="table-scroll" style="text-align:left;border-top:1px solid var(--border);padding-top:16px;">
             <table class="data-table">
               <thead><tr><th>Kapampangan</th><th>Phonetic</th><th>English</th><th>Result</th></tr></thead>
               <tbody>
@@ -1551,7 +1564,7 @@ function renderPronunciationReference(container) {
     <div class="grid-2" style="margin-bottom:20px;">
       <div class="card">
         <h3 style="font-family:var(--font-display);margin:0 0 12px;">1. Five Pure Vowels</h3>
-        <table class="data-table">
+        <div class="table-scroll"><table class="data-table">
           <thead><tr><th>Letter</th><th>Sound & IPA</th><th>Example</th><th></th></tr></thead>
           <tbody>
             ${g.vowels.map((v) => `
@@ -1563,13 +1576,13 @@ function renderPronunciationReference(container) {
               </tr>
             `).join("")}
           </tbody>
-        </table>
+        </table></div>
         <div class="tip-box" style="margin-top:12px;font-size:12.5px;"><strong>Allophone Tip:</strong> ${escapeHtml(g.vowel_tip)}</div>
       </div>
 
       <div class="card">
         <h3 style="font-family:var(--font-display);margin:0 0 12px;">2. Diphthongs (Vowel + y/w)</h3>
-        <table class="data-table">
+        <div class="table-scroll"><table class="data-table">
           <thead><tr><th>Diphthong</th><th>Sound</th><th>Example</th><th></th></tr></thead>
           <tbody>
             ${g.diphthongs.map((d) => `
@@ -1581,7 +1594,7 @@ function renderPronunciationReference(container) {
               </tr>
             `).join("")}
           </tbody>
-        </table>
+        </table></div>
       </div>
     </div>
 
@@ -1635,7 +1648,7 @@ function renderPronunciationReference(container) {
 
     <div class="card">
       <h3 style="font-family:var(--font-display);margin:0 0 12px;">6. High-Frequency Starter Breakdowns</h3>
-      <table class="data-table">
+      <div class="table-scroll"><table class="data-table">
         <thead><tr><th>Kapampangan</th><th>English</th><th>Syllable Breakdown (CAPS = stressed)</th><th>Practice</th></tr></thead>
         <tbody>
           ${g.starter_breakdowns.map((sb, idx) => `
@@ -1650,7 +1663,7 @@ function renderPronunciationReference(container) {
             </tr>
           `).join("")}
         </tbody>
-      </table>
+      </table></div>
     </div>
   `;
 
@@ -1832,7 +1845,7 @@ async function init() {
     if (el) el.textContent = desc;
   });
 
-  $$(".nav-item").forEach((btn) => {
+  $$(".nav-item, .bottom-nav-item").forEach((btn) => {
     btn.onclick = () => {
       state.activeLessonId = null;
       setView(btn.dataset.view);
@@ -1843,9 +1856,12 @@ async function init() {
     state.speechRate = parseFloat(e.target.value) || 0.85;
     showToast(`Audio speed set to ${state.speechRate}×`);
   };
-  $("#mobile-menu-btn").onclick = () => {
-    $("#sidebar").classList.toggle("open");
-  };
+  $("#mobile-menu-btn").onclick = toggleDrawer;
+  $("#sidebar-close-btn")?.addEventListener("click", closeDrawer);
+  $("#sidebar-backdrop")?.addEventListener("click", closeDrawer);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDrawer();
+  });
 
   try {
     const data = await apiBootstrap();

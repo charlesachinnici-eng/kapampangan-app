@@ -2,24 +2,29 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1f1a17" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
   <title>Malaus! — Kapampangan Learning Studio</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="apple-touch-icon" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
   <div class="app-shell">
     <!-- Sidebar Navigation -->
     <aside class="sidebar" id="sidebar">
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">✦</div>
-        <div>
+        <div style="flex:1;min-width:0;">
           <div class="brand-name">Malaus!</div>
           <div class="brand-sub">Kapampangan Studio</div>
         </div>
+        <button class="sidebar-close-btn" id="sidebar-close-btn" aria-label="Close menu">✕</button>
       </div>
 
       <nav class="nav-list" aria-label="Main navigation">
@@ -85,6 +90,30 @@
       </main>
     </div>
   </div>
+
+  <!-- Mobile Bottom Navigation Bar (Phones) -->
+  <nav class="bottom-nav" aria-label="Mobile navigation">
+    <button class="bottom-nav-item active" data-view="dashboard">
+      <span class="bottom-nav-icon">◈</span>
+      <span>Home</span>
+    </button>
+    <button class="bottom-nav-item" data-view="lessons">
+      <span class="bottom-nav-icon">◫</span>
+      <span>Lessons</span>
+    </button>
+    <button class="bottom-nav-item" data-view="quiz">
+      <span class="bottom-nav-icon">❖</span>
+      <span>Quiz</span>
+    </button>
+    <button class="bottom-nav-item" data-view="pronunciation">
+      <span class="bottom-nav-icon">◎</span>
+      <span>Speak</span>
+    </button>
+    <button class="bottom-nav-item" data-view="dictionary">
+      <span class="bottom-nav-icon">☰</span>
+      <span>Words</span>
+    </button>
+  </nav>
 
   <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
