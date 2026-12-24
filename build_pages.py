@@ -23,7 +23,7 @@ def main():
     os.makedirs(DOCS_DIR, exist_ok=True)
 
     # 1. Copy frontend files
-    for fname in ("index.html", "styles.css", "app.js", "audio.js"):
+    for fname in ("index.html", "styles.css", "app.js", "audio.js", "favicon.svg"):
         shutil.copy2(os.path.join(WEB_DIR, fname), os.path.join(DOCS_DIR, fname))
 
     # 2. Copy JSON datasets
